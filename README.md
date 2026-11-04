@@ -19,7 +19,7 @@ The two parts connect: phases found in historical data (Q1) suggest which featur
 | Source | Content | Time span | Status |
 |---|---|---|---|
 | Bank statements | Transactions: date, amount, merchant | Multi-year | ✅ Received |
-| Spotify extended streaming history | Every play: timestamp, track, artist, duration | Multi-year | ⬜ Requested |
+| Spotify extended streaming history | Every play: timestamp, track, artist, duration, skips | Dec 2024 – Nov 2026 (~43.6k plays) | ✅ Received |
 | Step count | Daily steps from phone / health app | Multi-year (if history is kept) | ⬜ To export |
 | Activity / sports | Workouts: type, duration, time of day | TBD | ⬜ Requested |
 | Screen time | Daily usage per app | This semester (logged forward) | ⬜ Logging |
