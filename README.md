@@ -2,7 +2,7 @@
 
 > Can my passive digital footprint reveal the phases of my life — and tell when I'm under stress?
 
-A personal data science project built entirely on data from my own life: bank transactions, music listening history, daily step count, physical activity and phone usage. Instead of describing *what* I do, the project asks whether these signals, combined, carry information about *how my life is going*.
+A personal data science project built entirely on data from my own life: bank transactions, music listening history, daily step count and physical activity. Instead of describing *what* I do, the project asks whether these signals, combined, carry information about *how my life is going*.
 
 ## Research Questions
 
@@ -10,7 +10,7 @@ A personal data science project built entirely on data from my own life: bank tr
 Applying change-point detection to multi-year behavioural data, can an algorithm segment my life into distinct phases without being told where they are? How well do the detected breakpoints line up with real milestones (starting university, jobs, summer breaks), and which milestones left no trace in the data at all?
 
 **2. Stress detection (predictive)**
-Using only passive signals, can a model distinguish exam weeks from regular weeks? Exam periods come from the academic calendar, which gives clean, objective labels. Which signals are the strongest giveaways: late-night listening, food delivery spending, a drop in exercise or daily steps, screen time?
+Using only passive signals, can a model distinguish exam weeks from regular weeks? Exam periods come from the academic calendar, which gives clean, objective labels. Which signals are the strongest giveaways: late-night listening, food delivery spending, a drop in exercise or daily steps?
 
 The two parts connect: phases found in historical data (Q1) suggest which features matter, and those features are then tested on data collected during this semester (Q2).
 
@@ -19,10 +19,9 @@ The two parts connect: phases found in historical data (Q1) suggest which featur
 | Source | Content | Time span | Status |
 |---|---|---|---|
 | Bank statements | Transactions: date, amount, merchant | Multi-year | ✅ Received |
-| Spotify extended streaming history | Every play: timestamp, track, artist, duration, skips | Dec 2024 – Nov 2026 (~43.6k plays) | ✅ Received |
+| Spotify extended streaming history | Every play: timestamp, track, artist, duration, skips | Dec 2023 – Nov 2026 (~74k plays) | ✅ Received |
 | Step count | Daily steps from phone / health app | Multi-year (if history is kept) | ⬜ To export |
 | Activity / sports | Workouts: type, duration, time of day | TBD | ⬜ Requested |
-| Screen time | Daily usage per app | This semester (logged forward) | ⬜ Logging |
 | Academic calendar | Exam weeks → labels for Q2 | Full university period | ⬜ To compile |
 | Life milestones | Known turning points → ground truth for Q1 | Multi-year | ⬜ To compile |
 
