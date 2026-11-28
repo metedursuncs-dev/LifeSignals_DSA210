@@ -7,7 +7,7 @@ A personal data science project built entirely on data from my own life: bank tr
 ## Research Questions
 
 **1. Life phase detection (exploratory)**
-Applying change-point detection to multi-year behavioural data, can an algorithm segment my life into distinct phases without being told where they are? How well do the detected breakpoints line up with real milestones (starting university, jobs, summer breaks), and which milestones left no trace in the data at all?
+Applying change-point detection to multi-year behavioural data, can an algorithm segment my life into distinct phases without being told where they are? How well do the detected breakpoints line up with the academic calendar (semesters, exam periods, summer and winter breaks), and which of these transitions left no trace in the data at all?
 
 **2. Stress detection (predictive)**
 Using only passive signals, can a model distinguish exam weeks from regular weeks? Exam periods come from the academic calendar, which gives clean, objective labels. Which signals are the strongest giveaways: late-night listening, food delivery spending, a drop in exercise or daily steps?
@@ -22,8 +22,7 @@ The two parts connect: phases found in historical data (Q1) suggest which featur
 | Spotify extended streaming history | Every play: timestamp, track, artist, duration, skips | Dec 2023 – Nov 2026 (~74k plays) | ✅ Received |
 | Step count | Daily steps from phone / health app | Multi-year (if history is kept) | ⬜ To export |
 | Activity / sports | Workouts: type, duration, time of day | TBD | ⬜ Requested |
-| Academic calendar | Exam weeks → labels for Q2 | Full university period | ⬜ To compile |
-| Life milestones | Known turning points → ground truth for Q1 | Multi-year | ⬜ To compile |
+| Academic calendar | Semesters, exam weeks, breaks → reference for Q1, labels for Q2 | Full university period | ⬜ To compile |
 
 ## Privacy
 
@@ -55,7 +54,7 @@ life-signals/
 - [ ] **Phase 0 — Setup:** repo, privacy rules, request all data exports
 - [ ] **Phase 1 — Ingestion:** a loader per source, unified daily table
 - [ ] **Phase 2 — Exploration:** per-source EDA, data quality and gaps
-- [ ] **Phase 3 — Life phases:** change-point detection, comparison with milestones
+- [ ] **Phase 3 — Life phases:** change-point detection, comparison with the academic calendar
 - [ ] **Phase 4 — Stress detection:** labelling, feature engineering, classification and feature importance
 - [ ] **Phase 5 — Write-up:** final report and figures
 
