@@ -19,7 +19,7 @@ The two parts connect: phases found in historical data (Q1) suggest which featur
 | Source | Content | Time span | Status |
 |---|---|---|---|
 | Bank statements | Transactions: date, amount, merchant | Multi-year | ✅ Received |
-| Spotify extended streaming history | Every play: timestamp, track, artist, duration, skips | Dec 2023 – Nov 2026 (~74k plays) | ✅ Received |
+| Spotify streaming history | Every play: timestamp, track, artist, duration; skips only until 2 Nov 2026 | Dec 2023 – Dec 2026 (~81k plays) | ✅ Received |
 | Step count | Daily steps from phone / health app | Multi-year (if history is kept) | ⬜ To export |
 | Activity / sports | Workouts: type, duration, time of day | TBD | ⬜ Requested |
 | Academic calendar | Semesters, exam weeks, breaks → reference for Q1, labels for Q2 | Full university period | ⬜ To compile |

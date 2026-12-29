@@ -46,7 +46,7 @@ def plot_hours(plays):
 
 
 if __name__ == "__main__":
-    plays = pd.read_csv(INPUT_FILE)
+    plays = pd.read_csv(INPUT_FILE, low_memory=False)
     plays = add_day(plays)
     plays.to_csv(OUTPUT_FILE, index=False)
     plot_hours(plays)
