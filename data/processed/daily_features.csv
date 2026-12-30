@@ -1,0 +1,1095 @@
+day,music_minutes,night_minutes,podcast_minutes,songs,short_play_share,repeat_share,repeat_share_first20,phase,term
+2023-12-28,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2023-12-29,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2023-12-30,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2023-12-31,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-01-01,129.646,0.0,9.83,47.0,0.242,0.043,0.1,before_university,Before university
+2024-01-02,157.019,0.0,0.0,55.0,0.421,0.073,0.0,before_university,Before university
+2024-01-03,203.807,0.0,0.623,74.0,0.26,0.162,0.1,before_university,Before university
+2024-01-04,131.961,0.0,0.623,43.0,0.189,0.302,0.05,before_university,Before university
+2024-01-05,182.081,0.0,14.219,71.0,0.311,0.197,0.0,before_university,Before university
+2024-01-06,108.776,0.0,18.595,35.0,0.222,0.057,0.1,before_university,Before university
+2024-01-07,145.061,0.0,37.846,50.0,0.367,0.28,0.1,before_university,Before university
+2024-01-08,280.661,0.0,3.937,79.0,0.262,0.215,0.05,before_university,Before university
+2024-01-09,112.342,0.0,0.0,39.0,0.552,0.0,0.0,before_university,Before university
+2024-01-10,167.072,0.0,0.02,59.0,0.404,0.153,0.15,before_university,Before university
+2024-01-11,214.255,0.0,0.0,61.0,0.291,0.049,0.0,before_university,Before university
+2024-01-12,144.788,0.0,2.978,44.0,0.241,0.159,0.1,before_university,Before university
+2024-01-13,70.846,0.0,13.556,24.0,0.111,0.083,0.1,before_university,Before university
+2024-01-14,146.689,0.0,0.0,46.0,0.589,0.022,0.05,before_university,Before university
+2024-01-15,123.642,0.0,6.817,40.0,0.344,0.075,0.1,before_university,Before university
+2024-01-16,183.049,0.182,3.674,66.0,0.258,0.167,0.05,before_university,Before university
+2024-01-17,127.378,0.0,3.708,53.0,0.442,0.038,0.0,before_university,Before university
+2024-01-18,200.556,0.0,3.143,73.0,0.263,0.178,0.05,before_university,Before university
+2024-01-19,243.195,0.0,3.143,77.0,0.26,0.312,0.3,before_university,Before university
+2024-01-20,188.791,0.0,0.0,67.0,0.212,0.179,0.15,before_university,Before university
+2024-01-21,109.324,0.0,0.0,39.0,0.487,0.179,0.1,before_university,Before university
+2024-01-22,230.515,0.0,0.06,77.0,0.325,0.182,0.1,before_university,Before university
+2024-01-23,176.791,0.0,0.0,59.0,0.28,0.254,0.15,before_university,Before university
+2024-01-24,234.905,0.0,0.0,81.0,0.404,0.346,0.25,before_university,Before university
+2024-01-25,210.937,0.0,0.0,69.0,0.361,0.13,0.15,before_university,Before university
+2024-01-26,135.041,0.0,0.0,42.0,0.236,0.048,0.0,before_university,Before university
+2024-01-27,174.791,0.0,0.0,67.0,0.247,0.269,0.0,before_university,Before university
+2024-01-28,220.891,0.0,3.143,85.0,0.635,0.376,0.3,before_university,Before university
+2024-01-29,199.466,3.416,4.919,66.0,0.405,0.318,0.1,before_university,Before university
+2024-01-30,206.33,0.0,0.667,65.0,0.35,0.092,0.05,before_university,Before university
+2024-01-31,174.056,0.234,11.644,54.0,0.129,0.333,0.05,before_university,Before university
+2024-02-01,271.993,0.0,6.548,90.0,0.419,0.222,0.1,before_university,Before university
+2024-02-02,135.571,0.0,1.08,43.0,0.317,0.116,0.15,before_university,Before university
+2024-02-03,191.853,0.0,0.0,58.0,0.611,0.138,0.05,before_university,Before university
+2024-02-04,120.796,0.0,7.348,40.0,0.444,0.1,0.05,before_university,Before university
+2024-02-05,297.677,0.0,4.073,100.0,0.167,0.32,0.15,before_university,Before university
+2024-02-06,224.282,0.0,3.143,68.0,0.227,0.368,0.15,before_university,Before university
+2024-02-07,334.411,0.0,0.0,111.0,0.24,0.315,0.1,before_university,Before university
+2024-02-08,140.499,0.0,0.623,46.0,0.324,0.174,0.2,before_university,Before university
+2024-02-09,119.121,0.0,0.0,41.0,0.255,0.098,0.1,before_university,Before university
+2024-02-10,61.659,0.267,0.0,21.0,0.661,0.286,0.25,before_university,Before university
+2024-02-11,32.863,0.0,0.0,11.0,0.214,0.0,,before_university,Before university
+2024-02-12,280.563,0.0,3.674,88.0,0.328,0.273,0.05,before_university,Before university
+2024-02-13,183.789,0.0,0.623,58.0,0.171,0.31,0.35,before_university,Before university
+2024-02-14,167.678,0.0,6.081,56.0,0.3,0.25,0.0,before_university,Before university
+2024-02-15,245.925,0.0,27.644,72.0,0.308,0.278,0.15,before_university,Before university
+2024-02-16,147.017,0.0,9.662,47.0,0.161,0.17,0.0,before_university,Before university
+2024-02-17,72.307,0.0,31.953,21.0,0.382,0.048,0.05,before_university,Before university
+2024-02-18,170.927,0.0,2.391,56.0,0.423,0.071,0.0,before_university,Before university
+2024-02-19,279.512,0.0,17.229,87.0,0.209,0.276,0.05,before_university,Before university
+2024-02-20,222.61,0.0,3.674,68.0,0.15,0.176,0.1,before_university,Before university
+2024-02-21,290.062,0.0,3.674,95.0,0.246,0.379,0.0,before_university,Before university
+2024-02-22,189.163,0.0,1.119,65.0,0.253,0.385,0.2,before_university,Before university
+2024-02-23,152.578,9.642,6.286,50.0,0.39,0.22,0.1,before_university,Before university
+2024-02-24,89.592,0.0,3.143,30.0,0.423,0.033,0.0,before_university,Before university
+2024-02-25,110.042,0.0,7.186,37.0,0.675,0.081,0.0,before_university,Before university
+2024-02-26,261.853,0.0,11.644,83.0,0.297,0.265,0.05,before_university,Before university
+2024-02-27,298.872,0.0,3.766,93.0,0.29,0.14,0.0,before_university,Before university
+2024-02-28,158.523,0.0,1.391,56.0,0.411,0.321,0.45,before_university,Before university
+2024-02-29,320.778,0.0,16.961,100.0,0.338,0.14,0.0,before_university,Before university
+2024-03-01,103.896,0.0,0.837,35.0,0.83,0.029,0.05,before_university,Before university
+2024-03-02,90.34,0.0,11.796,29.0,0.764,0.034,0.05,before_university,Before university
+2024-03-03,79.42,0.0,6.274,21.0,0.708,0.095,0.1,before_university,Before university
+2024-03-04,189.43,0.0,8.544,53.0,0.48,0.17,0.05,before_university,Before university
+2024-03-05,220.882,0.0,8.134,67.0,0.28,0.164,0.0,before_university,Before university
+2024-03-06,236.596,0.0,4.153,78.0,0.345,0.295,0.2,before_university,Before university
+2024-03-07,273.564,0.0,10.592,85.0,0.325,0.282,0.1,before_university,Before university
+2024-03-08,252.081,0.062,0.623,83.0,0.461,0.277,0.15,before_university,Before university
+2024-03-09,258.419,0.0,28.677,75.0,0.513,0.147,0.2,before_university,Before university
+2024-03-10,112.71,0.0,3.143,35.0,0.521,0.229,0.35,before_university,Before university
+2024-03-11,254.399,0.0,1.152,75.0,0.49,0.227,0.1,before_university,Before university
+2024-03-12,295.054,0.0,0.998,99.0,0.208,0.101,0.05,before_university,Before university
+2024-03-13,259.701,0.0,4.44,85.0,0.553,0.271,0.1,before_university,Before university
+2024-03-14,370.746,0.0,9.228,111.0,0.393,0.153,0.05,before_university,Before university
+2024-03-15,230.726,131.445,4.208,67.0,0.295,0.239,0.15,before_university,Before university
+2024-03-16,108.232,0.0,14.325,35.0,0.722,0.2,0.2,before_university,Before university
+2024-03-17,117.437,0.0,0.623,40.0,0.556,0.15,0.25,before_university,Before university
+2024-03-18,131.691,0.0,1.901,45.0,0.211,0.089,0.0,before_university,Before university
+2024-03-19,34.666,34.405,0.505,15.0,0.634,0.4,,before_university,Before university
+2024-03-20,225.814,18.199,5.994,64.0,0.754,0.359,0.3,before_university,Before university
+2024-03-21,15.049,0.022,5.289,6.0,0.625,0.167,,before_university,Before university
+2024-03-22,95.011,0.0,0.0,30.0,0.5,0.067,0.1,before_university,Before university
+2024-03-23,9.412,0.0,0.594,6.0,0.9,0.0,,before_university,Before university
+2024-03-24,182.344,0.0,0.623,62.0,0.235,0.194,0.15,before_university,Before university
+2024-03-25,136.959,0.0,0.048,48.0,0.505,0.167,0.05,before_university,Before university
+2024-03-26,377.286,0.0,7.163,110.0,0.532,0.191,0.1,before_university,Before university
+2024-03-27,405.494,0.0,0.652,133.0,0.231,0.233,0.1,before_university,Before university
+2024-03-28,178.191,0.0,3.881,58.0,0.341,0.19,0.15,before_university,Before university
+2024-03-29,324.078,0.0,0.0,97.0,0.23,0.093,0.0,before_university,Before university
+2024-03-30,179.288,0.0,3.143,48.0,0.294,0.062,0.05,before_university,Before university
+2024-03-31,234.696,0.0,3.194,69.0,0.4,0.087,0.1,before_university,Before university
+2024-04-01,303.475,0.0,0.0,88.0,0.285,0.091,0.05,before_university,Before university
+2024-04-02,336.231,0.0,8.72,102.0,0.493,0.275,0.2,before_university,Before university
+2024-04-03,261.054,0.0,46.276,78.0,0.316,0.179,0.1,before_university,Before university
+2024-04-04,262.538,0.0,0.0,82.0,0.464,0.073,0.05,before_university,Before university
+2024-04-05,191.293,0.0,0.0,55.0,0.353,0.073,0.0,before_university,Before university
+2024-04-06,104.668,0.0,0.998,33.0,0.233,0.0,0.0,before_university,Before university
+2024-04-07,244.11,0.0,0.998,72.0,0.544,0.056,0.05,before_university,Before university
+2024-04-08,280.523,0.0,3.098,95.0,0.475,0.116,0.15,before_university,Before university
+2024-04-09,148.578,0.0,1.141,47.0,0.505,0.043,0.0,before_university,Before university
+2024-04-10,160.988,2.068,3.098,44.0,0.323,0.205,0.1,before_university,Before university
+2024-04-11,184.33,0.337,6.39,56.0,0.398,0.375,0.35,before_university,Before university
+2024-04-12,193.229,60.263,1.024,55.0,0.276,0.218,0.05,before_university,Before university
+2024-04-13,156.112,0.0,0.091,50.0,0.367,0.16,0.1,before_university,Before university
+2024-04-14,94.734,3.149,0.0,26.0,0.698,0.077,0.1,before_university,Before university
+2024-04-15,290.641,0.0,4.874,94.0,0.365,0.117,0.0,before_university,Before university
+2024-04-16,211.657,0.0,0.0,72.0,0.321,0.306,0.3,before_university,Before university
+2024-04-17,209.362,0.0,1.776,56.0,0.446,0.071,0.05,before_university,Before university
+2024-04-18,255.524,0.0,4.881,86.0,0.381,0.14,0.15,before_university,Before university
+2024-04-19,205.596,0.0,2.298,71.0,0.237,0.225,0.05,before_university,Before university
+2024-04-20,217.498,0.248,0.0,64.0,0.595,0.438,0.0,before_university,Before university
+2024-04-21,172.785,0.0,0.0,53.0,0.232,0.472,0.3,before_university,Before university
+2024-04-22,330.099,0.0,3.141,87.0,0.287,0.299,0.1,before_university,Before university
+2024-04-23,46.147,0.0,0.0,19.0,0.648,0.368,,before_university,Before university
+2024-04-24,316.157,0.0,0.0,94.0,0.277,0.277,0.25,before_university,Before university
+2024-04-25,363.359,0.0,2.274,98.0,0.424,0.184,0.1,before_university,Before university
+2024-04-26,134.113,0.0,0.0,42.0,0.344,0.571,0.2,before_university,Before university
+2024-04-27,94.122,0.0,0.0,39.0,0.264,0.103,0.1,before_university,Before university
+2024-04-28,65.57,0.0,0.0,19.0,0.732,0.053,,before_university,Before university
+2024-04-29,252.715,0.0,0.0,67.0,0.23,0.224,0.1,before_university,Before university
+2024-04-30,117.112,0.0,0.0,39.0,0.204,0.308,0.25,before_university,Before university
+2024-05-01,54.847,0.0,0.0,15.0,0.211,0.0,,before_university,Before university
+2024-05-02,414.414,70.409,0.0,123.0,0.158,0.203,0.15,before_university,Before university
+2024-05-03,117.625,41.904,0.0,36.0,0.41,0.472,0.25,before_university,Before university
+2024-05-04,116.515,2.49,0.0,34.0,0.46,0.353,0.05,before_university,Before university
+2024-05-05,331.336,4.666,0.0,93.0,0.285,0.419,0.05,before_university,Before university
+2024-05-06,378.808,45.344,0.0,108.0,0.206,0.537,0.15,before_university,Before university
+2024-05-07,56.052,0.0,0.0,18.0,0.333,0.167,,before_university,Before university
+2024-05-08,192.253,0.0,0.0,56.0,0.333,0.321,0.05,before_university,Before university
+2024-05-09,306.259,0.0,8.879,93.0,0.225,0.204,0.1,before_university,Before university
+2024-05-10,179.627,14.623,0.0,55.0,0.267,0.509,0.2,before_university,Before university
+2024-05-11,223.885,0.0,1.354,63.0,0.267,0.27,0.2,before_university,Before university
+2024-05-12,176.277,0.0,0.516,69.0,0.599,0.275,0.05,before_university,Before university
+2024-05-13,250.356,0.0,6.491,75.0,0.194,0.2,0.05,before_university,Before university
+2024-05-14,204.8,0.0,0.0,56.0,0.222,0.089,0.0,before_university,Before university
+2024-05-15,238.168,0.0,0.0,78.0,0.31,0.244,0.1,before_university,Before university
+2024-05-16,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-05-17,23.588,1.077,0.03,8.0,0.652,0.125,,before_university,Before university
+2024-05-18,189.85,0.0,0.0,53.0,0.785,0.189,0.15,before_university,Before university
+2024-05-19,262.767,0.0,0.0,80.0,0.167,0.25,0.25,before_university,Before university
+2024-05-20,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-05-21,317.482,0.0,4.033,91.0,0.235,0.341,0.15,before_university,Before university
+2024-05-22,269.44,1.469,7.284,80.0,0.355,0.162,0.05,before_university,Before university
+2024-05-23,367.965,0.0,3.11,120.0,0.388,0.283,0.05,before_university,Before university
+2024-05-24,123.011,29.656,3.098,40.0,0.07,0.2,0.25,before_university,Before university
+2024-05-25,232.367,41.784,2.812,69.0,0.266,0.174,0.3,before_university,Before university
+2024-05-26,77.866,0.0,0.0,28.0,0.222,0.286,0.1,before_university,Before university
+2024-05-27,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-05-28,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-05-29,206.04,0.552,17.913,62.0,0.253,0.258,0.1,before_university,Before university
+2024-05-30,191.448,0.0,0.0,59.0,0.234,0.305,0.25,before_university,Before university
+2024-05-31,118.665,11.282,0.623,36.0,0.28,0.278,0.25,before_university,Before university
+2024-06-01,240.561,1.006,8.281,70.0,0.369,0.214,0.05,before_university,Before university
+2024-06-02,192.173,0.0,0.051,55.0,0.214,0.345,0.7,before_university,Before university
+2024-06-03,318.744,33.632,2.672,92.0,0.324,0.391,0.0,before_university,Before university
+2024-06-04,332.777,0.0,0.022,101.0,0.327,0.198,0.25,before_university,Before university
+2024-06-05,39.25,0.0,0.0,10.0,0.412,0.1,,before_university,Before university
+2024-06-06,52.629,0.0,0.0,15.0,0.318,0.533,,before_university,Before university
+2024-06-07,1.385,0.0,0.0,1.0,0.5,0.0,,before_university,Before university
+2024-06-08,6.747,0.0,0.0,3.0,0.4,0.0,,before_university,Before university
+2024-06-09,47.842,0.193,0.0,14.0,0.533,0.071,,before_university,Before university
+2024-06-10,153.514,0.0,0.514,51.0,0.414,0.196,0.2,before_university,Before university
+2024-06-11,51.763,0.0,0.0,23.0,0.558,0.087,0.05,before_university,Before university
+2024-06-12,172.304,0.0,0.0,63.0,0.284,0.016,0.0,before_university,Before university
+2024-06-13,114.295,0.0,0.0,38.0,0.406,0.105,0.05,before_university,Before university
+2024-06-14,86.298,0.0,3.792,37.0,0.83,0.027,0.0,before_university,Before university
+2024-06-15,1.315,0.0,0.0,1.0,0.75,0.0,,before_university,Before university
+2024-06-16,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-06-17,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-06-18,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-06-19,96.859,93.043,0.0,30.0,0.725,0.367,0.45,before_university,Before university
+2024-06-20,176.056,97.73,3.143,48.0,0.02,0.021,0.0,before_university,Before university
+2024-06-21,127.803,0.0,0.0,33.0,0.083,0.121,0.15,before_university,Before university
+2024-06-22,71.242,0.0,0.0,25.0,0.444,0.24,0.15,before_university,Before university
+2024-06-23,379.181,17.335,3.143,133.0,0.184,0.286,0.05,before_university,Before university
+2024-06-24,258.825,11.617,3.143,85.0,0.086,0.047,0.0,before_university,Before university
+2024-06-25,287.742,63.075,0.0,91.0,0.305,0.176,0.05,before_university,Before university
+2024-06-26,270.296,0.0,0.0,71.0,0.066,0.085,0.0,before_university,Before university
+2024-06-27,104.445,65.569,0.0,31.0,0.262,0.161,0.1,before_university,Before university
+2024-06-28,401.402,50.445,3.143,109.0,0.128,0.064,0.05,before_university,Before university
+2024-06-29,152.153,0.0,0.0,55.0,0.295,0.164,0.0,before_university,Before university
+2024-06-30,276.801,0.0,3.143,79.0,0.012,0.013,0.0,before_university,Before university
+2024-07-01,460.913,0.0,0.0,116.0,0.033,0.164,0.8,before_university,Before university
+2024-07-02,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-07-03,286.078,0.0,0.0,74.0,0.098,0.135,0.05,before_university,Before university
+2024-07-04,181.117,11.774,3.143,51.0,0.121,0.059,0.1,before_university,Before university
+2024-07-05,156.217,0.0,0.0,68.0,0.105,0.294,0.05,before_university,Before university
+2024-07-06,124.876,2.185,0.0,43.0,0.14,0.093,0.0,before_university,Before university
+2024-07-07,150.03,1.375,0.0,43.0,0.283,0.093,0.1,before_university,Before university
+2024-07-08,163.551,0.267,0.0,54.0,0.115,0.444,0.85,before_university,Before university
+2024-07-09,146.34,0.0,0.0,49.0,0.155,0.878,0.8,before_university,Before university
+2024-07-10,453.709,16.279,0.0,133.0,0.036,0.624,0.0,before_university,Before university
+2024-07-11,435.398,3.669,0.623,154.0,0.094,0.325,0.8,before_university,Before university
+2024-07-12,149.715,0.0,0.0,48.0,0.158,0.042,0.1,before_university,Before university
+2024-07-13,200.202,0.363,0.0,59.0,0.262,0.322,0.0,before_university,Before university
+2024-07-14,189.655,0.0,7.056,58.0,0.463,0.31,0.4,before_university,Before university
+2024-07-15,185.721,0.0,0.0,54.0,0.28,0.37,0.1,before_university,Before university
+2024-07-16,204.699,0.0,3.143,61.0,0.187,0.18,0.05,before_university,Before university
+2024-07-17,46.818,21.897,0.02,12.0,0.143,0.0,,before_university,Before university
+2024-07-18,78.105,0.0,0.0,20.0,0.565,0.05,0.05,before_university,Before university
+2024-07-19,71.37,0.0,0.0,19.0,0.136,0.105,,before_university,Before university
+2024-07-20,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-07-21,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-07-22,20.009,0.0,0.0,8.0,0.75,0.125,,before_university,Before university
+2024-07-23,118.82,0.0,0.06,39.0,0.25,0.282,0.3,before_university,Before university
+2024-07-24,159.595,0.0,7.097,47.0,0.254,0.085,0.15,before_university,Before university
+2024-07-25,289.273,86.018,0.0,88.0,0.093,0.068,0.0,before_university,Before university
+2024-07-26,290.359,47.765,0.066,92.0,0.22,0.098,0.1,before_university,Before university
+2024-07-27,140.442,0.0,0.0,46.0,0.193,0.196,0.2,before_university,Before university
+2024-07-28,106.081,2.091,0.0,31.0,0.53,0.065,0.0,before_university,Before university
+2024-07-29,168.142,0.0,0.0,66.0,0.327,0.606,0.7,before_university,Before university
+2024-07-30,255.59,0.0,1.66,84.0,0.468,0.417,0.35,before_university,Before university
+2024-07-31,311.272,0.0,0.31,105.0,0.222,0.305,0.25,before_university,Before university
+2024-08-01,263.949,5.009,0.0,92.0,0.37,0.543,0.2,before_university,Before university
+2024-08-02,252.172,0.0,6.241,84.0,0.364,0.417,0.3,before_university,Before university
+2024-08-03,291.402,0.0,0.495,102.0,0.203,0.422,0.0,before_university,Before university
+2024-08-04,38.612,0.0,0.0,15.0,0.464,0.133,,before_university,Before university
+2024-08-05,13.914,0.0,0.772,7.0,0.562,0.286,,before_university,Before university
+2024-08-06,197.906,29.71,9.167,68.0,0.32,0.456,0.1,before_university,Before university
+2024-08-07,136.523,2.733,1.963,45.0,0.286,0.133,0.2,before_university,Before university
+2024-08-08,281.909,1.342,0.0,85.0,0.41,0.118,0.0,before_university,Before university
+2024-08-09,131.358,0.0,2.488,36.0,0.39,0.028,0.05,before_university,Before university
+2024-08-10,296.792,0.0,10.751,94.0,0.21,0.181,0.0,before_university,Before university
+2024-08-11,113.269,2.757,0.0,34.0,0.209,0.147,0.1,before_university,Before university
+2024-08-12,173.572,0.0,1.057,56.0,0.138,0.107,0.1,before_university,Before university
+2024-08-13,236.775,0.0,1.04,72.0,0.39,0.236,0.15,before_university,Before university
+2024-08-14,218.489,18.563,3.667,67.0,0.264,0.209,0.0,before_university,Before university
+2024-08-15,134.282,0.0,1.745,40.0,0.551,0.05,0.1,before_university,Before university
+2024-08-16,46.181,0.0,9.204,14.0,0.176,0.643,,before_university,Before university
+2024-08-17,234.262,0.0,10.528,76.0,0.283,0.171,0.1,before_university,Before university
+2024-08-18,281.535,0.0,0.0,95.0,0.112,0.842,0.9,before_university,Before university
+2024-08-19,206.49,0.317,3.852,74.0,0.253,0.324,0.2,before_university,Before university
+2024-08-20,248.82,0.338,0.0,80.0,0.14,0.888,0.95,before_university,Before university
+2024-08-21,3.884,0.0,0.0,1.0,0.667,0.0,,before_university,Before university
+2024-08-22,241.95,0.0,5.982,69.0,0.08,0.145,0.0,before_university,Before university
+2024-08-23,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-08-24,153.499,57.71,0.0,47.0,0.145,0.34,0.15,before_university,Before university
+2024-08-25,247.545,88.629,0.0,80.0,0.14,0.15,0.2,before_university,Before university
+2024-08-26,171.304,0.0,0.0,45.0,0.211,0.133,0.1,before_university,Before university
+2024-08-27,241.255,0.0,3.143,90.0,0.072,0.044,0.0,before_university,Before university
+2024-08-28,80.125,4.161,0.0,25.0,0.074,0.08,0.1,before_university,Before university
+2024-08-29,129.356,8.878,0.0,37.0,0.229,0.0,0.0,before_university,Before university
+2024-08-30,147.916,0.0,0.0,54.0,0.182,0.167,0.05,before_university,Before university
+2024-08-31,265.568,30.838,0.37,68.0,0.209,0.132,0.1,before_university,Before university
+2024-09-01,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-09-02,107.415,6.157,3.257,35.0,0.65,0.114,0.15,before_university,Before university
+2024-09-03,25.463,0.435,0.0,7.0,0.952,0.143,,before_university,Before university
+2024-09-04,131.949,26.154,0.0,46.0,0.207,0.109,0.15,before_university,Before university
+2024-09-05,225.085,42.839,21.571,67.0,0.579,0.164,0.0,before_university,Before university
+2024-09-06,73.952,0.0,0.0,20.0,0.167,0.0,0.0,before_university,Before university
+2024-09-07,27.816,12.626,0.0,9.0,0.308,0.333,,before_university,Before university
+2024-09-08,1.805,0.0,0.0,1.0,0.9,0.0,,before_university,Before university
+2024-09-09,0.0,0.0,0.0,0.0,,,,before_university,Before university
+2024-09-10,61.876,0.377,3.098,17.0,0.19,0.0,,before_university,Before university
+2024-09-11,122.538,18.621,3.143,30.0,0.231,0.1,0.1,before_university,Before university
+2024-09-12,98.088,1.698,0.0,27.0,0.357,0.0,0.0,before_university,Before university
+2024-09-13,165.307,0.0,8.855,50.0,0.091,0.06,0.15,before_university,Before university
+2024-09-14,76.765,0.0,0.0,23.0,0.0,0.13,0.15,before_university,Before university
+2024-09-15,219.624,0.0,19.165,62.0,0.075,0.5,0.85,before_university,Before university
+2024-09-16,299.501,0.0,5.077,88.0,0.093,0.023,0.0,before_university,Before university
+2024-09-17,348.183,72.103,0.0,96.0,0.373,0.135,0.1,before_university,Before university
+2024-09-18,202.808,0.0,6.241,57.0,0.109,0.088,0.1,before_university,Before university
+2024-09-19,124.043,0.0,0.0,37.0,0.403,0.243,0.05,before_university,Before university
+2024-09-20,278.872,0.459,14.353,79.0,0.112,0.266,0.05,before_university,Before university
+2024-09-21,224.009,0.0,3.738,56.0,0.138,0.536,0.55,before_university,Before university
+2024-09-22,131.114,0.0,0.998,34.0,0.128,0.088,0.0,before_university,Before university
+2024-09-23,212.269,0.0,10.163,60.0,0.178,0.067,0.1,classes,Fall 2024 (prep)
+2024-09-24,185.028,0.0,1.081,60.0,0.341,0.117,0.1,classes,Fall 2024 (prep)
+2024-09-25,279.653,0.0,11.755,81.0,0.198,0.136,0.15,classes,Fall 2024 (prep)
+2024-09-26,196.498,0.0,0.0,64.0,0.247,0.141,0.25,classes,Fall 2024 (prep)
+2024-09-27,157.148,0.0,1.745,45.0,0.135,0.044,0.05,classes,Fall 2024 (prep)
+2024-09-28,156.566,0.0,12.499,42.0,0.087,0.119,0.0,classes,Fall 2024 (prep)
+2024-09-29,73.197,0.0,7.005,23.0,0.148,0.174,0.15,classes,Fall 2024 (prep)
+2024-09-30,28.185,0.0,1.753,9.0,0.438,0.111,,classes,Fall 2024 (prep)
+2024-10-01,103.541,0.0,0.0,28.0,0.44,0.071,0.05,classes,Fall 2024 (prep)
+2024-10-02,159.521,0.0,4.851,50.0,0.107,0.14,0.0,classes,Fall 2024 (prep)
+2024-10-03,227.652,0.0,3.143,65.0,0.097,0.077,0.0,classes,Fall 2024 (prep)
+2024-10-04,165.621,0.0,3.143,42.0,0.023,0.0,0.0,classes,Fall 2024 (prep)
+2024-10-05,287.029,0.0,0.998,81.0,0.19,0.284,0.0,classes,Fall 2024 (prep)
+2024-10-06,69.884,0.0,0.0,24.0,0.273,0.0,0.0,classes,Fall 2024 (prep)
+2024-10-07,144.014,0.0,0.0,43.0,0.173,0.07,0.0,classes,Fall 2024 (prep)
+2024-10-08,100.433,0.0,4.851,27.0,0.156,0.148,0.0,classes,Fall 2024 (prep)
+2024-10-09,205.08,0.0,9.793,62.0,0.195,0.177,0.05,classes,Fall 2024 (prep)
+2024-10-10,258.192,0.0,10.523,83.0,0.303,0.169,0.15,classes,Fall 2024 (prep)
+2024-10-11,195.767,0.0,0.0,60.0,0.189,0.133,0.15,classes,Fall 2024 (prep)
+2024-10-12,104.25,7.085,0.0,32.0,0.319,0.062,0.05,classes,Fall 2024 (prep)
+2024-10-13,235.057,0.0,0.0,66.0,0.258,0.152,0.05,classes,Fall 2024 (prep)
+2024-10-14,140.538,0.0,6.291,45.0,0.308,0.2,0.2,classes,Fall 2024 (prep)
+2024-10-15,81.317,0.0,0.0,29.0,0.194,0.138,0.2,classes,Fall 2024 (prep)
+2024-10-16,109.323,0.0,0.0,34.0,0.32,0.147,0.1,classes,Fall 2024 (prep)
+2024-10-17,231.529,0.0,1.745,73.0,0.161,0.151,0.25,classes,Fall 2024 (prep)
+2024-10-18,95.367,4.677,4.319,32.0,0.429,0.094,0.05,classes,Fall 2024 (prep)
+2024-10-19,177.386,0.0,1.125,60.0,0.178,0.133,0.05,classes,Fall 2024 (prep)
+2024-10-20,223.874,0.0,6.725,64.0,0.111,0.047,0.0,classes,Fall 2024 (prep)
+2024-10-21,224.374,0.0,0.0,82.0,0.241,0.183,0.1,classes,Fall 2024 (prep)
+2024-10-22,243.379,0.0,6.241,76.0,0.165,0.092,0.1,classes,Fall 2024 (prep)
+2024-10-23,70.585,0.0,0.136,20.0,0.81,0.1,0.1,classes,Fall 2024 (prep)
+2024-10-24,39.499,0.0,0.0,12.0,0.077,0.0,,classes,Fall 2024 (prep)
+2024-10-25,163.896,0.0,3.143,55.0,0.505,0.2,0.2,classes,Fall 2024 (prep)
+2024-10-26,236.137,74.714,1.236,80.0,0.37,0.15,0.1,classes,Fall 2024 (prep)
+2024-10-27,184.551,40.28,0.623,54.0,0.156,0.111,0.0,classes,Fall 2024 (prep)
+2024-10-28,14.824,0.0,0.0,4.0,0.2,0.0,,classes,Fall 2024 (prep)
+2024-10-29,90.157,0.0,0.0,26.0,0.188,0.077,0.1,classes,Fall 2024 (prep)
+2024-10-30,63.136,0.642,0.0,19.0,0.406,0.211,,classes,Fall 2024 (prep)
+2024-10-31,226.468,0.0,0.0,75.0,0.37,0.147,0.2,classes,Fall 2024 (prep)
+2024-11-01,90.397,0.0,0.0,37.0,0.26,0.324,0.3,classes,Fall 2024 (prep)
+2024-11-02,156.928,0.0,1.099,56.0,0.411,0.214,0.15,classes,Fall 2024 (prep)
+2024-11-03,139.305,0.0,0.0,39.0,0.264,0.154,0.25,classes,Fall 2024 (prep)
+2024-11-04,116.048,0.0,0.0,34.0,0.57,0.118,0.1,classes,Fall 2024 (prep)
+2024-11-05,104.897,0.0,0.0,37.0,0.275,0.135,0.2,classes,Fall 2024 (prep)
+2024-11-06,110.443,0.0,0.0,31.0,0.205,0.0,0.0,classes,Fall 2024 (prep)
+2024-11-07,113.036,0.0,9.24,39.0,0.278,0.128,0.15,classes,Fall 2024 (prep)
+2024-11-08,194.683,0.0,15.456,72.0,0.287,0.306,0.15,classes,Fall 2024 (prep)
+2024-11-09,368.474,0.0,12.943,106.0,0.019,0.415,0.0,classes,Fall 2024 (prep)
+2024-11-10,71.204,0.0,0.0,23.0,0.0,0.0,0.0,classes,Fall 2024 (prep)
+2024-11-11,187.728,0.0,1.081,72.0,0.172,0.069,0.1,classes,Fall 2024 (prep)
+2024-11-12,179.055,0.0,0.0,52.0,0.088,0.096,0.05,classes,Fall 2024 (prep)
+2024-11-13,292.924,8.447,35.505,85.0,0.341,0.224,0.05,classes,Fall 2024 (prep)
+2024-11-14,236.79,0.0,11.44,68.0,0.244,0.221,0.2,classes,Fall 2024 (prep)
+2024-11-15,238.199,10.718,3.563,74.0,0.187,0.149,0.15,classes,Fall 2024 (prep)
+2024-11-16,172.223,19.048,3.098,50.0,0.206,0.04,0.0,classes,Fall 2024 (prep)
+2024-11-17,369.869,3.778,4.141,102.0,0.105,0.422,0.05,classes,Fall 2024 (prep)
+2024-11-18,295.48,0.0,7.251,108.0,0.245,0.204,0.3,classes,Fall 2024 (prep)
+2024-11-19,280.292,0.0,4.096,115.0,0.218,0.035,0.1,classes,Fall 2024 (prep)
+2024-11-20,314.069,12.213,16.427,99.0,0.438,0.172,0.15,classes,Fall 2024 (prep)
+2024-11-21,104.037,0.0,0.0,32.0,0.135,0.188,0.15,classes,Fall 2024 (prep)
+2024-11-22,536.077,10.242,18.796,158.0,0.255,0.392,0.1,classes,Fall 2024 (prep)
+2024-11-23,178.123,17.92,32.684,51.0,0.595,0.137,0.05,classes,Fall 2024 (prep)
+2024-11-24,139.694,2.092,0.0,53.0,0.145,0.094,0.0,classes,Fall 2024 (prep)
+2024-11-25,225.284,0.0,6.865,81.0,0.283,0.37,0.35,classes,Fall 2024 (prep)
+2024-11-26,111.753,31.58,4.243,30.0,0.333,0.133,0.1,classes,Fall 2024 (prep)
+2024-11-27,219.556,2.094,4.896,67.0,0.28,0.194,0.05,classes,Fall 2024 (prep)
+2024-11-28,242.369,5.615,0.312,76.0,0.224,0.289,0.3,classes,Fall 2024 (prep)
+2024-11-29,221.552,0.0,6.718,65.0,0.504,0.185,0.15,classes,Fall 2024 (prep)
+2024-11-30,84.903,0.0,0.0,30.0,0.362,0.333,0.45,classes,Fall 2024 (prep)
+2024-12-01,91.913,0.0,3.098,29.0,0.275,0.345,0.45,classes,Fall 2024 (prep)
+2024-12-02,229.042,9.199,3.993,73.0,0.298,0.356,0.3,classes,Fall 2024 (prep)
+2024-12-03,199.334,0.337,9.49,61.0,0.378,0.164,0.15,classes,Fall 2024 (prep)
+2024-12-04,169.653,0.0,22.986,52.0,0.429,0.25,0.2,classes,Fall 2024 (prep)
+2024-12-05,106.834,11.468,12.092,36.0,0.538,0.306,0.2,classes,Fall 2024 (prep)
+2024-12-06,176.084,2.829,5.115,61.0,0.419,0.131,0.1,classes,Fall 2024 (prep)
+2024-12-07,29.215,0.0,0.0,9.0,0.357,0.0,,classes,Fall 2024 (prep)
+2024-12-08,10.676,0.0,1.149,4.0,0.0,0.0,,classes,Fall 2024 (prep)
+2024-12-09,82.371,0.0,0.998,27.0,0.325,0.148,0.2,classes,Fall 2024 (prep)
+2024-12-10,93.678,0.0,0.674,44.0,0.17,0.023,0.05,classes,Fall 2024 (prep)
+2024-12-11,93.494,0.0,7.625,28.0,0.333,0.143,0.2,classes,Fall 2024 (prep)
+2024-12-12,123.748,0.0,1.482,37.0,0.383,0.189,0.25,classes,Fall 2024 (prep)
+2024-12-13,107.751,0.0,2.925,34.0,0.171,0.059,0.1,classes,Fall 2024 (prep)
+2024-12-14,146.79,0.0,0.0,36.0,0.0,0.0,0.0,classes,Fall 2024 (prep)
+2024-12-15,88.027,8.4,31.665,31.0,0.569,0.065,0.1,classes,Fall 2024 (prep)
+2024-12-16,129.36,0.0,0.0,39.0,0.4,0.564,0.4,classes,Fall 2024 (prep)
+2024-12-17,112.786,5.301,0.0,38.0,0.406,0.447,0.35,classes,Fall 2024 (prep)
+2024-12-18,65.016,0.0,10.213,22.0,0.405,0.136,0.15,classes,Fall 2024 (prep)
+2024-12-19,101.666,1.93,0.071,29.0,0.194,0.241,0.15,classes,Fall 2024 (prep)
+2024-12-20,5.539,0.0,0.247,3.0,0.625,0.0,,classes,Fall 2024 (prep)
+2024-12-21,106.127,0.0,0.0,38.0,0.367,0.211,0.1,classes,Fall 2024 (prep)
+2024-12-22,200.211,0.0,0.0,54.0,0.182,0.333,0.05,classes,Fall 2024 (prep)
+2024-12-23,118.218,14.284,0.26,33.0,0.34,0.273,0.15,classes,Fall 2024 (prep)
+2024-12-24,40.007,0.0,16.237,13.0,0.071,0.538,,classes,Fall 2024 (prep)
+2024-12-25,45.636,5.234,17.73,15.0,0.062,0.6,,classes,Fall 2024 (prep)
+2024-12-26,76.907,0.0,5.048,25.0,0.107,0.12,0.15,classes,Fall 2024 (prep)
+2024-12-27,101.042,1.942,12.032,29.0,0.408,0.103,0.0,classes,Fall 2024 (prep)
+2024-12-28,81.959,0.0,6.31,25.0,0.419,0.12,0.15,classes,Fall 2024 (prep)
+2024-12-29,17.718,0.0,2.089,5.0,0.286,0.0,,classes,Fall 2024 (prep)
+2024-12-30,139.663,0.0,2.089,40.0,0.07,0.05,0.0,classes,Fall 2024 (prep)
+2024-12-31,2.907,2.739,0.0,1.0,0.8,0.0,,classes,Fall 2024 (prep)
+2025-01-01,29.438,24.966,13.497,10.0,0.524,0.1,,classes,Fall 2024 (prep)
+2025-01-02,46.362,0.0,17.936,15.0,0.118,0.533,,classes,Fall 2024 (prep)
+2025-01-03,21.291,0.0,0.033,6.0,0.25,0.0,,classes,Fall 2024 (prep)
+2025-01-04,89.105,0.0,0.0,25.0,0.038,0.0,0.0,classes,Fall 2024 (prep)
+2025-01-05,11.992,0.0,0.0,3.0,0.0,0.0,,classes,Fall 2024 (prep)
+2025-01-06,206.548,0.0,0.083,65.0,0.261,0.154,0.1,classes,Fall 2024 (prep)
+2025-01-07,137.867,0.0,2.411,40.0,0.111,0.125,0.05,classes,Fall 2024 (prep)
+2025-01-08,84.651,0.0,3.143,30.0,0.302,0.0,0.0,finals,Fall 2024 (prep)
+2025-01-09,58.943,0.0,0.467,22.0,0.389,0.136,0.05,finals,Fall 2024 (prep)
+2025-01-10,0.0,0.0,0.0,0.0,,,,finals,Fall 2024 (prep)
+2025-01-11,23.871,0.0,3.26,7.0,0.364,0.0,,finals,Fall 2024 (prep)
+2025-01-12,5.816,0.0,12.725,3.0,0.4,0.0,,finals,Fall 2024 (prep)
+2025-01-13,1.083,1.083,0.0,1.0,0.0,0.0,,finals,Fall 2024 (prep)
+2025-01-14,9.99,0.0,0.0,4.0,0.5,0.0,,finals,Fall 2024 (prep)
+2025-01-15,0.167,0.0,0.0,0.0,1.0,,,finals,Fall 2024 (prep)
+2025-01-16,36.85,0.0,3.725,10.0,0.231,0.1,,semester_break,Fall 2024 (prep)
+2025-01-17,0.0,0.0,0.0,0.0,,,,semester_break,Fall 2024 (prep)
+2025-01-18,7.614,7.614,2.727,2.0,0.714,0.0,,semester_break,Fall 2024 (prep)
+2025-01-19,5.335,0.0,0.0,2.0,0.0,0.0,,semester_break,Fall 2024 (prep)
+2025-01-20,134.275,0.0,0.0,34.0,0.673,0.794,0.7,semester_break,Fall 2024 (prep)
+2025-01-21,46.577,0.0,0.0,15.0,0.211,0.0,,semester_break,Fall 2024 (prep)
+2025-01-22,0.0,0.0,0.0,0.0,,,,semester_break,Fall 2024 (prep)
+2025-01-23,125.802,0.0,0.0,41.0,0.109,0.146,0.0,semester_break,Fall 2024 (prep)
+2025-01-24,63.776,0.0,0.0,19.0,0.136,0.105,,semester_break,Fall 2024 (prep)
+2025-01-25,356.883,0.0,5.454,97.0,0.049,0.794,0.45,semester_break,Fall 2024 (prep)
+2025-01-26,6.093,0.0,0.0,3.0,0.0,0.0,,semester_break,Fall 2024 (prep)
+2025-01-27,107.934,0.0,0.0,30.0,0.211,0.1,0.15,semester_break,Fall 2024 (prep)
+2025-01-28,22.669,0.0,0.0,6.0,0.571,0.0,,semester_break,Fall 2024 (prep)
+2025-01-29,0.0,0.0,0.0,0.0,,,,semester_break,Fall 2024 (prep)
+2025-01-30,1.471,0.0,0.0,2.0,0.714,0.0,,semester_break,Fall 2024 (prep)
+2025-01-31,0.24,0.0,0.0,0.0,1.0,,,semester_break,Fall 2024 (prep)
+2025-02-01,53.043,0.0,0.0,18.0,0.217,0.222,,semester_break,Fall 2024 (prep)
+2025-02-02,17.645,0.0,0.0,5.0,0.375,0.0,,semester_break,Fall 2024 (prep)
+2025-02-03,11.919,0.0,0.0,5.0,0.286,0.0,,semester_break,Fall 2024 (prep)
+2025-02-04,21.203,0.0,0.0,8.0,0.111,0.125,,semester_break,Fall 2024 (prep)
+2025-02-05,90.488,16.984,0.0,32.0,0.573,0.281,0.05,classes,Spring 2025
+2025-02-06,44.311,0.0,0.0,15.0,0.4,0.2,,classes,Spring 2025
+2025-02-07,99.816,1.078,0.0,35.0,0.205,0.057,0.05,classes,Spring 2025
+2025-02-08,0.266,0.0,0.0,0.0,1.0,,,classes,Spring 2025
+2025-02-09,51.35,0.0,0.0,17.0,0.37,0.118,,classes,Spring 2025
+2025-02-10,83.806,0.0,0.0,27.0,0.289,0.148,0.15,classes,Spring 2025
+2025-02-11,88.239,0.0,0.0,28.0,0.222,0.107,0.1,classes,Spring 2025
+2025-02-12,0.0,0.0,0.0,0.0,,,,classes,Spring 2025
+2025-02-13,117.923,1.265,0.336,36.0,0.163,0.139,0.05,classes,Spring 2025
+2025-02-14,99.985,0.0,0.826,36.0,0.265,0.111,0.2,classes,Spring 2025
+2025-02-15,2.541,0.0,0.0,2.0,0.667,0.5,,classes,Spring 2025
+2025-02-16,89.604,3.444,0.25,31.0,0.262,0.032,0.05,classes,Spring 2025
+2025-02-17,65.609,0.0,0.0,22.0,0.312,0.0,0.0,classes,Spring 2025
+2025-02-18,20.805,0.0,0.0,7.0,0.533,0.0,,classes,Spring 2025
+2025-02-19,0.0,0.0,0.0,0.0,,,,classes,Spring 2025
+2025-02-20,48.378,0.0,0.0,13.0,0.071,0.0,,classes,Spring 2025
+2025-02-21,32.298,0.0,0.0,10.0,0.091,0.0,,classes,Spring 2025
+2025-02-22,0.0,0.0,0.33,0.0,,,,classes,Spring 2025
+2025-02-23,73.392,0.0,0.0,21.0,0.087,0.143,0.1,classes,Spring 2025
+2025-02-24,8.911,0.0,0.0,3.0,0.0,0.0,,classes,Spring 2025
+2025-02-25,113.037,0.0,5.52,38.0,0.255,0.158,0.15,classes,Spring 2025
+2025-02-26,247.644,36.824,0.4,83.0,0.399,0.048,0.0,classes,Spring 2025
+2025-02-27,204.751,1.37,0.759,57.0,0.472,0.105,0.05,classes,Spring 2025
+2025-02-28,173.952,0.0,0.0,56.0,0.325,0.179,0.15,classes,Spring 2025
+2025-03-01,47.6,0.0,0.0,23.0,0.395,0.652,0.75,classes,Spring 2025
+2025-03-02,2.316,0.0,0.0,1.0,0.0,0.0,,classes,Spring 2025
+2025-03-03,68.997,0.743,0.46,28.0,0.812,0.464,0.55,classes,Spring 2025
+2025-03-04,162.029,0.0,0.0,53.0,0.264,0.491,0.1,classes,Spring 2025
+2025-03-05,155.146,0.695,0.0,50.0,0.219,0.34,0.05,classes,Spring 2025
+2025-03-06,135.792,0.0,2.728,45.0,0.224,0.156,0.2,classes,Spring 2025
+2025-03-07,137.178,0.0,0.79,48.0,0.304,0.417,0.15,classes,Spring 2025
+2025-03-08,24.728,0.0,0.0,8.0,0.333,0.25,,classes,Spring 2025
+2025-03-09,63.014,10.615,0.0,22.0,0.5,0.0,0.0,classes,Spring 2025
+2025-03-10,34.362,0.379,0.065,11.0,0.522,0.0,,classes,Spring 2025
+2025-03-11,193.827,0.0,0.0,57.0,0.337,0.211,0.15,classes,Spring 2025
+2025-03-12,238.439,0.0,0.0,73.0,0.348,0.137,0.0,midterms,Spring 2025
+2025-03-13,45.64,0.0,0.0,17.0,0.227,0.235,,midterms,Spring 2025
+2025-03-14,163.114,0.0,0.0,45.0,0.318,0.0,0.0,midterms,Spring 2025
+2025-03-15,79.806,1.181,2.728,27.0,0.156,0.074,0.0,midterms,Spring 2025
+2025-03-16,0.0,0.0,0.0,0.0,,,,classes,Spring 2025
+2025-03-17,146.928,0.0,5.457,45.0,0.516,0.089,0.05,classes,Spring 2025
+2025-03-18,44.677,0.0,0.0,14.0,0.0,0.143,,classes,Spring 2025
+2025-03-19,103.165,0.0,0.0,30.0,0.444,0.167,0.05,midterms,Spring 2025
+2025-03-20,16.528,5.122,0.0,5.0,0.938,0.0,,midterms,Spring 2025
+2025-03-21,72.664,0.903,0.0,23.0,0.589,0.174,0.2,midterms,Spring 2025
+2025-03-22,149.321,5.659,0.0,54.0,0.27,0.204,0.2,midterms,Spring 2025
+2025-03-23,8.325,0.0,0.0,3.0,0.5,0.0,,classes,Spring 2025
+2025-03-24,2.681,2.59,1.3,1.0,0.889,0.0,,classes,Spring 2025
+2025-03-25,109.829,0.0,13.137,37.0,0.448,0.108,0.0,classes,Spring 2025
+2025-03-26,73.75,0.0,0.0,25.0,0.359,0.04,0.05,classes,Spring 2025
+2025-03-27,154.038,1.987,0.041,46.0,0.258,0.174,0.15,classes,Spring 2025
+2025-03-28,213.171,14.536,5.457,63.0,0.232,0.048,0.0,classes,Spring 2025
+2025-03-29,15.339,0.723,0.714,6.0,0.667,0.0,,classes,Spring 2025
+2025-03-30,20.511,0.0,1.037,7.0,0.9,0.0,,spring_break,Spring 2025
+2025-03-31,14.761,0.0,15.678,4.0,0.789,0.0,,spring_break,Spring 2025
+2025-04-01,47.948,0.0,10.04,12.0,0.2,0.0,,spring_break,Spring 2025
+2025-04-02,68.408,0.141,1.649,17.0,0.605,0.0,,spring_break,Spring 2025
+2025-04-03,11.382,0.0,1.448,3.0,0.625,0.0,,spring_break,Spring 2025
+2025-04-04,9.156,0.0,4.211,2.0,0.97,0.0,,spring_break,Spring 2025
+2025-04-05,23.838,0.0,10.004,9.0,0.4,0.222,,midterms,Spring 2025
+2025-04-06,211.934,22.095,14.698,65.0,0.207,0.154,0.15,classes,Spring 2025
+2025-04-07,39.768,0.0,3.163,13.0,0.567,0.231,,classes,Spring 2025
+2025-04-08,70.082,0.0,22.469,25.0,0.265,0.24,0.3,classes,Spring 2025
+2025-04-09,62.936,0.0,15.086,22.0,0.241,0.091,0.1,midterms,Spring 2025
+2025-04-10,161.352,13.279,29.468,52.0,0.458,0.115,0.05,midterms,Spring 2025
+2025-04-11,196.138,0.0,19.923,63.0,0.284,0.095,0.15,midterms,Spring 2025
+2025-04-12,77.451,0.0,7.055,30.0,0.318,0.267,0.2,midterms,Spring 2025
+2025-04-13,45.96,0.0,0.0,20.0,0.375,0.05,0.05,classes,Spring 2025
+2025-04-14,99.562,0.0,1.875,35.0,0.205,0.086,0.1,classes,Spring 2025
+2025-04-15,107.22,0.0,0.26,42.0,0.333,0.0,0.0,classes,Spring 2025
+2025-04-16,25.579,0.0,0.0,10.0,0.375,0.0,,classes,Spring 2025
+2025-04-17,158.742,0.0,0.0,59.0,0.181,0.119,0.05,classes,Spring 2025
+2025-04-18,38.06,0.0,1.429,14.0,0.176,0.0,,classes,Spring 2025
+2025-04-19,220.097,0.0,1.429,73.0,0.247,0.11,0.0,classes,Spring 2025
+2025-04-20,9.98,0.0,0.0,5.0,0.0,0.0,,classes,Spring 2025
+2025-04-21,118.142,0.0,0.0,38.0,0.255,0.105,0.0,classes,Spring 2025
+2025-04-22,245.321,38.792,7.023,75.0,0.219,0.08,0.0,classes,Spring 2025
+2025-04-23,48.377,0.197,1.429,13.0,0.133,0.077,,classes,Spring 2025
+2025-04-24,236.583,0.0,8.998,69.0,0.216,0.058,0.0,classes,Spring 2025
+2025-04-25,22.478,0.0,4.226,7.0,0.533,0.143,,classes,Spring 2025
+2025-04-26,18.475,0.0,0.0,7.0,0.5,0.0,,classes,Spring 2025
+2025-04-27,55.672,0.0,2.875,13.0,0.316,0.308,,classes,Spring 2025
+2025-04-28,41.268,0.0,1.429,15.0,0.4,0.067,,classes,Spring 2025
+2025-04-29,0.0,0.0,0.0,0.0,,,,classes,Spring 2025
+2025-04-30,42.61,0.0,2.871,14.0,0.391,0.071,,classes,Spring 2025
+2025-05-01,41.076,0.0,1.429,14.0,0.125,0.143,,classes,Spring 2025
+2025-05-02,0.632,0.0,0.0,1.0,0.5,0.0,,classes,Spring 2025
+2025-05-03,101.786,12.691,0.0,29.0,0.194,0.31,0.3,classes,Spring 2025
+2025-05-04,0.0,0.0,0.0,0.0,,,,midterms,Spring 2025
+2025-05-05,45.859,3.75,0.0,13.0,0.409,0.154,,midterms,Spring 2025
+2025-05-06,222.314,0.0,14.948,76.0,0.191,0.118,0.05,midterms,Spring 2025
+2025-05-07,128.788,0.0,26.415,48.0,0.368,0.125,0.1,midterms,Spring 2025
+2025-05-08,301.65,0.0,25.355,101.0,0.521,0.337,0.2,classes,Spring 2025
+2025-05-09,25.53,0.0,0.0,10.0,0.412,0.1,,classes,Spring 2025
+2025-05-10,62.794,18.866,0.272,19.0,0.406,0.211,,midterms,Spring 2025
+2025-05-11,164.375,0.0,0.289,46.0,0.678,0.348,0.25,midterms,Spring 2025
+2025-05-12,142.149,0.0,0.0,41.0,0.128,0.293,0.3,midterms,Spring 2025
+2025-05-13,173.504,0.0,3.802,50.0,0.351,0.34,0.5,midterms,Spring 2025
+2025-05-14,182.365,0.0,3.142,65.0,0.44,0.169,0.15,midterms,Spring 2025
+2025-05-15,152.822,0.0,2.728,47.0,0.266,0.213,0.05,midterms,Spring 2025
+2025-05-16,273.675,0.0,9.435,85.0,0.52,0.153,0.05,midterms,Spring 2025
+2025-05-17,174.239,4.615,0.0,65.0,0.454,0.292,0.2,midterms,Spring 2025
+2025-05-18,321.699,87.385,0.0,109.0,0.18,0.862,0.3,classes,Spring 2025
+2025-05-19,329.93,79.227,0.0,111.0,0.098,0.775,0.25,classes,Spring 2025
+2025-05-20,208.706,110.066,0.0,71.0,0.041,0.775,0.3,classes,Spring 2025
+2025-05-21,191.92,35.567,2.972,71.0,0.245,0.648,0.3,classes,Spring 2025
+2025-05-22,185.317,2.25,1.761,65.0,0.286,0.2,0.0,classes,Spring 2025
+2025-05-23,75.546,3.736,4.091,26.0,0.509,0.231,0.1,classes,Spring 2025
+2025-05-24,169.87,0.0,0.827,59.0,0.157,0.237,0.2,finals,Spring 2025
+2025-05-25,24.84,0.689,2.298,8.0,0.5,0.125,,finals,Spring 2025
+2025-05-26,44.072,0.514,1.487,15.0,0.483,0.133,,finals,Spring 2025
+2025-05-27,80.479,52.832,0.0,28.0,0.491,0.357,0.15,finals,Spring 2025
+2025-05-28,125.334,63.464,0.093,36.0,0.143,0.056,0.0,finals,Spring 2025
+2025-05-29,244.099,53.252,7.608,77.0,0.353,0.195,0.0,finals,Spring 2025
+2025-05-30,193.209,30.698,8.931,70.0,0.186,0.257,0.3,finals,Spring 2025
+2025-05-31,125.823,0.0,1.429,36.0,0.2,0.083,0.1,finals,Spring 2025
+2025-06-01,77.337,0.0,0.0,27.0,0.156,0.148,0.15,finals,Spring 2025
+2025-06-02,55.882,0.0,0.616,17.0,0.452,0.0,,finals,Spring 2025
+2025-06-03,0.0,0.0,0.0,0.0,,,,finals,Spring 2025
+2025-06-04,55.415,0.0,3.123,23.0,0.233,0.087,0.1,finals,Spring 2025
+2025-06-05,9.459,6.663,2.338,5.0,0.75,0.0,,summer,Summer 2025
+2025-06-06,91.419,5.459,1.498,29.0,0.194,0.069,0.05,summer,Summer 2025
+2025-06-07,21.073,13.68,6.485,9.0,0.775,0.0,,summer,Summer 2025
+2025-06-08,2.334,2.334,0.0,1.0,0.8,0.0,,summer,Summer 2025
+2025-06-09,17.093,0.0,0.0,6.0,0.571,0.0,,summer,Summer 2025
+2025-06-10,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-06-11,94.079,2.749,14.729,32.0,0.111,0.344,0.1,summer,Summer 2025
+2025-06-12,35.453,0.0,0.0,11.0,0.154,0.0,,summer,Summer 2025
+2025-06-13,24.968,0.0,0.0,9.0,0.182,0.111,,summer,Summer 2025
+2025-06-14,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-06-15,8.184,0.0,0.0,5.0,0.0,0.0,,summer,Summer 2025
+2025-06-16,34.339,0.0,0.067,13.0,0.278,0.308,,summer,Summer 2025
+2025-06-17,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-06-18,72.975,0.0,0.029,28.0,0.364,0.25,0.3,summer,Summer 2025
+2025-06-19,17.982,0.0,0.0,10.0,0.231,0.0,,summer,Summer 2025
+2025-06-20,45.638,0.0,0.361,18.0,0.633,0.222,,summer,Summer 2025
+2025-06-21,0.947,0.0,0.0,0.0,1.0,,,summer,Summer 2025
+2025-06-22,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-06-23,94.442,35.04,4.696,28.0,0.222,0.036,0.05,summer,Summer 2025
+2025-06-24,84.337,40.841,5.549,36.0,0.25,0.028,0.05,summer,Summer 2025
+2025-06-25,102.5,80.271,0.017,33.0,0.25,0.03,0.0,summer,Summer 2025
+2025-06-26,18.941,0.0,0.0,9.0,0.1,0.0,,summer,Summer 2025
+2025-06-27,0.335,0.335,0.287,0.0,1.0,,,summer,Summer 2025
+2025-06-28,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-06-29,41.042,0.0,2.567,14.0,0.333,0.0,,summer,Summer 2025
+2025-06-30,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-01,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-02,52.072,0.0,0.0,22.0,0.214,0.182,0.1,summer,Summer 2025
+2025-07-03,0.707,0.0,0.0,1.0,0.75,0.0,,summer,Summer 2025
+2025-07-04,57.54,0.0,0.0,18.0,0.647,0.333,,summer,Summer 2025
+2025-07-05,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-06,0.016,0.0,0.0,0.0,1.0,,,summer,Summer 2025
+2025-07-07,1.392,0.0,0.0,0.0,1.0,,,summer,Summer 2025
+2025-07-08,152.683,0.0,0.128,56.0,0.385,0.286,0.05,summer,Summer 2025
+2025-07-09,64.059,0.0,0.0,24.0,0.111,0.125,0.05,summer,Summer 2025
+2025-07-10,49.616,0.0,0.0,16.0,0.304,0.0,,summer,Summer 2025
+2025-07-11,2.251,0.0,0.0,1.0,0.0,0.0,,summer,Summer 2025
+2025-07-12,29.108,0.0,0.0,10.0,0.231,0.1,,summer,Summer 2025
+2025-07-13,84.02,0.0,3.422,30.0,0.062,0.133,0.15,summer,Summer 2025
+2025-07-14,56.386,20.079,0.0,18.0,0.4,0.056,,summer,Summer 2025
+2025-07-15,168.648,0.0,1.961,56.0,0.309,0.304,0.25,summer,Summer 2025
+2025-07-16,42.712,0.0,0.827,13.0,0.35,0.0,,summer,Summer 2025
+2025-07-17,96.91,0.0,0.0,31.0,0.38,0.097,0.15,summer,Summer 2025
+2025-07-18,1.146,0.0,0.0,1.0,0.0,0.0,,summer,Summer 2025
+2025-07-19,44.493,0.0,0.0,13.0,0.235,0.0,,summer,Summer 2025
+2025-07-20,36.133,1.295,0.0,13.0,0.188,0.0,,summer,Summer 2025
+2025-07-21,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-22,0.619,0.0,0.0,1.0,0.0,0.0,,summer,Summer 2025
+2025-07-23,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-24,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-25,0.456,0.456,0.0,0.0,1.0,,,summer,Summer 2025
+2025-07-26,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-27,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-07-28,5.077,5.077,0.0,3.0,0.4,0.0,,summer,Summer 2025
+2025-07-29,0.387,0.387,0.0,0.0,1.0,,,summer,Summer 2025
+2025-07-30,93.624,0.0,0.0,34.0,0.306,0.441,0.2,summer,Summer 2025
+2025-07-31,14.937,0.0,0.0,5.0,0.286,0.0,,summer,Summer 2025
+2025-08-01,2.742,0.0,0.0,1.0,0.0,0.0,,summer,Summer 2025
+2025-08-02,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-08-03,13.454,0.0,0.0,8.0,0.579,0.0,,summer,Summer 2025
+2025-08-04,21.761,0.0,0.0,7.0,0.767,0.0,,summer,Summer 2025
+2025-08-05,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-08-06,53.387,6.375,0.0,15.0,0.783,0.2,,summer,Summer 2025
+2025-08-07,0.184,0.0,0.0,0.0,1.0,,,summer,Summer 2025
+2025-08-08,162.23,2.657,0.0,54.0,0.455,0.037,0.0,summer,Summer 2025
+2025-08-09,6.974,0.0,0.0,3.0,0.812,0.333,,summer,Summer 2025
+2025-08-10,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-08-11,102.456,0.0,0.745,37.0,0.327,0.243,0.25,summer,Summer 2025
+2025-08-12,31.076,0.0,0.0,8.0,0.273,0.0,,summer,Summer 2025
+2025-08-13,65.552,0.0,0.0,25.0,0.737,0.16,0.2,summer,Summer 2025
+2025-08-14,27.896,0.0,0.0,12.0,0.294,0.333,,summer,Summer 2025
+2025-08-15,0.784,0.0,0.0,1.0,0.5,0.0,,summer,Summer 2025
+2025-08-16,2.147,2.147,0.0,1.0,0.667,0.0,,summer,Summer 2025
+2025-08-17,0.982,0.0,0.0,1.0,0.0,0.0,,summer,Summer 2025
+2025-08-18,51.108,14.908,0.522,13.0,0.812,0.154,,summer,Summer 2025
+2025-08-19,71.858,0.0,8.904,25.0,0.324,0.24,0.2,summer,Summer 2025
+2025-08-20,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-08-21,46.602,0.0,0.0,19.0,0.269,0.263,,summer,Summer 2025
+2025-08-22,1.829,0.0,2.043,2.0,0.333,0.5,,summer,Summer 2025
+2025-08-23,0.008,0.0,0.0,0.0,1.0,,,summer,Summer 2025
+2025-08-24,112.635,0.0,0.0,40.0,0.42,0.4,0.15,summer,Summer 2025
+2025-08-25,17.24,0.0,0.0,6.0,0.333,0.0,,summer,Summer 2025
+2025-08-26,87.126,0.0,0.0,38.0,0.309,0.342,0.1,summer,Summer 2025
+2025-08-27,15.817,0.0,0.0,7.0,0.364,0.0,,summer,Summer 2025
+2025-08-28,55.045,0.0,0.0,21.0,0.087,0.095,0.1,summer,Summer 2025
+2025-08-29,23.245,0.0,0.0,10.0,0.091,0.1,,summer,Summer 2025
+2025-08-30,74.426,17.677,0.0,27.0,0.325,0.222,0.3,summer,Summer 2025
+2025-08-31,84.074,82.482,0.0,34.0,0.0,0.0,0.0,summer,Summer 2025
+2025-09-01,20.009,0.0,0.0,8.0,0.2,0.0,,summer,Summer 2025
+2025-09-02,21.362,0.0,0.0,5.0,0.615,0.0,,summer,Summer 2025
+2025-09-03,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-04,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-05,25.645,0.0,0.0,10.0,0.167,0.0,,summer,Summer 2025
+2025-09-06,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-07,5.127,5.103,0.0,2.0,0.5,0.0,,summer,Summer 2025
+2025-09-08,21.881,0.0,0.0,6.0,0.455,0.0,,summer,Summer 2025
+2025-09-09,58.972,54.217,0.0,22.0,0.185,0.045,0.05,summer,Summer 2025
+2025-09-10,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-11,235.99,0.0,0.0,95.0,0.234,0.589,0.1,summer,Summer 2025
+2025-09-12,4.64,0.0,0.0,2.0,0.333,0.0,,summer,Summer 2025
+2025-09-13,79.874,0.0,0.0,36.0,0.234,0.278,0.05,summer,Summer 2025
+2025-09-14,16.913,0.0,4.206,8.0,0.556,0.0,,summer,Summer 2025
+2025-09-15,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-16,6.769,6.769,4.142,3.0,0.5,0.0,,summer,Summer 2025
+2025-09-17,75.118,53.456,7.633,23.0,0.303,0.0,0.0,summer,Summer 2025
+2025-09-18,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-19,85.122,0.0,4.138,31.0,0.404,0.065,0.0,summer,Summer 2025
+2025-09-20,23.932,1.038,0.0,9.0,0.5,0.222,,summer,Summer 2025
+2025-09-21,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-22,0.0,0.0,0.0,0.0,,,,summer,Summer 2025
+2025-09-23,18.011,0.0,3.53,6.0,0.455,0.0,,summer,Summer 2025
+2025-09-24,110.375,0.0,0.598,42.0,0.208,0.095,0.05,summer,Summer 2025
+2025-09-25,24.184,0.0,4.74,7.0,0.462,0.0,,summer,Summer 2025
+2025-09-26,36.232,0.0,2.359,10.0,0.375,0.0,,summer,Summer 2025
+2025-09-27,54.44,0.0,3.515,15.0,0.4,0.267,,summer,Summer 2025
+2025-09-28,54.741,0.0,0.0,16.0,0.111,0.0,,summer,Summer 2025
+2025-09-29,95.252,0.0,0.0,31.0,0.446,0.161,0.05,classes,Fall 2025
+2025-09-30,60.71,0.0,0.0,21.0,0.192,0.095,0.1,classes,Fall 2025
+2025-10-01,87.176,0.0,0.0,22.0,0.593,0.0,0.0,classes,Fall 2025
+2025-10-02,2.858,0.0,0.0,2.0,0.714,0.0,,classes,Fall 2025
+2025-10-03,73.345,0.0,0.0,23.0,0.558,0.087,0.1,classes,Fall 2025
+2025-10-04,82.0,81.981,0.0,23.0,0.258,0.043,0.05,classes,Fall 2025
+2025-10-05,23.421,0.0,0.0,7.0,0.611,0.0,,classes,Fall 2025
+2025-10-06,113.564,0.0,8.094,43.0,0.204,0.047,0.0,classes,Fall 2025
+2025-10-07,157.409,7.761,24.704,52.0,0.212,0.519,0.2,classes,Fall 2025
+2025-10-08,59.417,0.0,4.981,24.0,0.294,0.083,0.1,classes,Fall 2025
+2025-10-09,0.0,0.0,0.0,0.0,,,,classes,Fall 2025
+2025-10-10,56.932,0.0,1.687,17.0,0.056,0.0,,classes,Fall 2025
+2025-10-11,57.496,0.0,4.12,17.0,0.19,0.0,,classes,Fall 2025
+2025-10-12,0.0,0.0,0.0,0.0,,,,classes,Fall 2025
+2025-10-13,18.55,0.0,0.0,8.0,0.111,0.0,,classes,Fall 2025
+2025-10-14,204.575,0.0,8.722,73.0,0.24,0.247,0.0,classes,Fall 2025
+2025-10-15,137.432,0.0,0.079,49.0,0.29,0.082,0.15,classes,Fall 2025
+2025-10-16,254.454,0.0,7.87,76.0,0.183,0.329,0.15,classes,Fall 2025
+2025-10-17,260.126,78.951,9.866,81.0,0.289,0.086,0.0,classes,Fall 2025
+2025-10-18,140.35,0.0,0.0,42.0,0.288,0.024,0.0,classes,Fall 2025
+2025-10-19,120.888,0.0,0.0,32.0,0.0,0.531,0.25,classes,Fall 2025
+2025-10-20,70.841,0.0,0.0,22.0,0.214,0.227,0.15,classes,Fall 2025
+2025-10-21,82.427,0.0,0.0,24.0,0.111,0.292,0.35,classes,Fall 2025
+2025-10-22,74.693,0.0,2.089,28.0,0.3,0.036,0.0,classes,Fall 2025
+2025-10-23,407.193,1.612,4.12,131.0,0.171,0.534,0.5,classes,Fall 2025
+2025-10-24,264.63,0.0,0.0,98.0,0.169,0.724,0.35,classes,Fall 2025
+2025-10-25,112.899,0.0,0.0,37.0,0.026,0.595,0.25,classes,Fall 2025
+2025-10-26,204.521,0.0,0.0,65.0,0.097,0.8,0.7,classes,Fall 2025
+2025-10-27,163.169,0.0,7.818,52.0,0.325,0.25,0.2,classes,Fall 2025
+2025-10-28,146.024,0.0,0.0,48.0,0.551,0.417,0.0,classes,Fall 2025
+2025-10-29,267.799,1.725,0.0,82.0,0.364,0.561,0.7,classes,Fall 2025
+2025-10-30,148.337,0.0,0.0,50.0,0.242,0.8,0.65,classes,Fall 2025
+2025-10-31,100.888,0.069,22.737,32.0,0.529,0.656,0.5,classes,Fall 2025
+2025-11-01,40.253,0.0,0.0,13.0,0.409,0.0,,classes,Fall 2025
+2025-11-02,116.75,47.658,4.12,33.0,0.214,0.152,0.2,classes,Fall 2025
+2025-11-03,129.541,11.62,4.12,40.0,0.184,0.275,0.25,classes,Fall 2025
+2025-11-04,341.219,0.0,4.12,120.0,0.184,0.55,0.0,classes,Fall 2025
+2025-11-05,457.738,1.781,7.627,142.0,0.107,0.444,0.05,midterms,Fall 2025
+2025-11-06,296.306,0.906,0.0,100.0,0.115,0.76,0.2,midterms,Fall 2025
+2025-11-07,207.268,0.0,2.249,62.0,0.205,0.097,0.05,midterms,Fall 2025
+2025-11-08,327.184,77.336,0.0,103.0,0.12,0.515,0.0,midterms,Fall 2025
+2025-11-09,126.807,30.338,1.055,35.0,0.222,0.314,0.1,classes,Fall 2025
+2025-11-10,43.843,0.0,0.0,15.0,0.444,0.2,,classes,Fall 2025
+2025-11-11,432.533,0.0,0.0,120.0,0.149,0.667,0.1,classes,Fall 2025
+2025-11-12,372.952,23.56,6.063,109.0,0.199,0.523,0.0,midterms,Fall 2025
+2025-11-13,449.088,7.346,6.825,131.0,0.211,0.374,0.15,midterms,Fall 2025
+2025-11-14,279.528,0.0,0.0,90.0,0.072,0.733,0.95,midterms,Fall 2025
+2025-11-15,120.969,0.0,0.468,39.0,0.188,0.538,0.3,midterms,Fall 2025
+2025-11-16,73.93,0.0,0.0,28.0,0.481,0.214,0.25,midterms,Fall 2025
+2025-11-17,215.642,11.565,0.0,77.0,0.163,0.403,0.45,classes,Fall 2025
+2025-11-18,361.185,1.134,0.0,104.0,0.063,0.683,0.3,classes,Fall 2025
+2025-11-19,289.631,0.0,0.121,87.0,0.112,0.379,0.15,midterms,Fall 2025
+2025-11-20,252.433,30.81,0.311,80.0,0.621,0.45,0.0,midterms,Fall 2025
+2025-11-21,114.656,0.0,0.508,42.0,0.25,0.143,0.1,midterms,Fall 2025
+2025-11-22,90.994,3.303,1.429,30.0,0.231,0.133,0.1,midterms,Fall 2025
+2025-11-23,77.788,0.0,0.0,29.0,0.147,0.034,0.0,classes,Fall 2025
+2025-11-24,148.001,0.0,0.0,45.0,0.196,0.156,0.2,classes,Fall 2025
+2025-11-25,218.91,0.0,0.0,89.0,0.073,0.506,0.2,classes,Fall 2025
+2025-11-26,216.634,0.0,0.0,85.0,0.227,0.459,0.0,classes,Fall 2025
+2025-11-27,372.554,0.394,23.962,127.0,0.142,0.331,0.0,classes,Fall 2025
+2025-11-28,158.501,0.0,2.412,57.0,0.123,0.105,0.2,classes,Fall 2025
+2025-11-29,84.544,0.0,2.412,25.0,0.107,0.04,0.05,classes,Fall 2025
+2025-11-30,52.16,0.0,0.0,17.0,0.485,0.529,,classes,Fall 2025
+2025-12-01,175.046,0.0,0.0,67.0,0.212,0.254,0.1,classes,Fall 2025
+2025-12-02,49.801,0.0,0.0,17.0,0.452,0.059,,classes,Fall 2025
+2025-12-03,68.814,0.494,0.0,20.0,0.31,0.05,0.05,midterms,Fall 2025
+2025-12-04,160.505,0.0,18.74,52.0,0.161,0.327,0.2,midterms,Fall 2025
+2025-12-05,274.911,0.0,7.98,81.0,0.11,0.481,0.1,midterms,Fall 2025
+2025-12-06,236.957,0.0,3.579,68.0,0.105,0.559,0.1,midterms,Fall 2025
+2025-12-07,311.303,0.0,0.0,84.0,0.152,0.214,0.2,classes,Fall 2025
+2025-12-08,279.48,4.079,0.0,77.0,0.025,0.104,0.05,classes,Fall 2025
+2025-12-09,147.793,0.0,0.0,40.0,0.111,0.275,0.2,classes,Fall 2025
+2025-12-10,73.761,0.0,5.414,22.0,0.476,0.045,0.05,classes,Fall 2025
+2025-12-11,164.518,0.0,6.623,47.0,0.096,0.128,0.05,classes,Fall 2025
+2025-12-12,51.632,0.0,2.412,19.0,0.095,0.0,,classes,Fall 2025
+2025-12-13,63.744,0.0,0.263,19.0,0.424,0.053,,classes,Fall 2025
+2025-12-14,173.209,0.0,6.479,50.0,0.138,0.46,0.0,classes,Fall 2025
+2025-12-15,137.729,0.0,0.0,45.0,0.25,0.156,0.1,classes,Fall 2025
+2025-12-16,264.868,0.0,6.623,75.0,0.242,0.147,0.15,classes,Fall 2025
+2025-12-17,132.337,0.0,1.922,45.0,0.151,0.044,0.0,classes,Fall 2025
+2025-12-18,298.678,0.267,0.0,99.0,0.139,0.424,0.3,classes,Fall 2025
+2025-12-19,91.913,0.0,0.0,37.0,0.196,0.081,0.15,classes,Fall 2025
+2025-12-20,0.0,0.0,0.0,0.0,,,,midterms,Fall 2025
+2025-12-21,0.584,0.0,0.0,0.0,1.0,,,midterms,Fall 2025
+2025-12-22,115.277,0.0,1.571,32.0,0.22,0.469,0.15,midterms,Fall 2025
+2025-12-23,85.419,0.0,0.0,31.0,0.088,0.065,0.0,midterms,Fall 2025
+2025-12-24,156.992,0.0,2.872,52.0,0.288,0.058,0.1,midterms,Fall 2025
+2025-12-25,232.08,0.0,15.517,71.0,0.134,0.225,0.05,midterms,Fall 2025
+2025-12-26,117.677,0.0,0.0,36.0,0.122,0.083,0.05,midterms,Fall 2025
+2025-12-27,287.985,0.0,0.0,94.0,0.266,0.33,0.0,classes,Fall 2025
+2025-12-28,111.71,0.0,0.0,39.0,0.629,0.026,0.0,classes,Fall 2025
+2025-12-29,333.318,0.0,0.267,103.0,0.183,0.214,0.0,classes,Fall 2025
+2025-12-30,248.35,0.0,6.924,72.0,0.294,0.042,0.05,classes,Fall 2025
+2025-12-31,111.78,0.0,0.0,32.0,0.086,0.031,0.0,classes,Fall 2025
+2026-01-01,203.747,92.124,0.0,61.0,0.116,0.59,0.1,classes,Fall 2025
+2026-01-02,405.128,0.0,0.0,124.0,0.225,0.71,0.2,classes,Fall 2025
+2026-01-03,468.916,0.0,0.0,170.0,0.101,0.576,0.1,classes,Fall 2025
+2026-01-04,352.736,67.341,0.0,104.0,0.08,0.298,0.0,finals,Fall 2025
+2026-01-05,480.0,0.0,0.0,129.0,0.184,0.364,0.0,finals,Fall 2025
+2026-01-06,335.322,1.211,2.728,102.0,0.221,0.098,0.05,finals,Fall 2025
+2026-01-07,314.217,13.698,0.0,96.0,0.119,0.125,0.0,finals,Fall 2025
+2026-01-08,374.024,6.947,0.0,112.0,0.164,0.277,0.1,finals,Fall 2025
+2026-01-09,129.3,0.653,0.0,41.0,0.255,0.073,0.1,finals,Fall 2025
+2026-01-10,130.638,0.0,3.518,36.0,0.163,0.0,0.0,finals,Fall 2025
+2026-01-11,312.799,0.0,3.168,85.0,0.076,0.035,0.0,finals,Fall 2025
+2026-01-12,10.153,0.0,0.0,5.0,0.167,0.0,,finals,Fall 2025
+2026-01-13,322.644,73.129,1.92,89.0,0.063,0.034,0.0,finals,Fall 2025
+2026-01-14,76.334,0.0,0.621,21.0,0.344,0.0,0.0,finals,Fall 2025
+2026-01-15,8.568,0.0,0.0,3.0,0.0,0.0,,semester_break,Fall 2025
+2026-01-16,90.366,0.0,7.313,26.0,0.316,0.192,0.1,semester_break,Fall 2025
+2026-01-17,43.152,0.0,1.405,11.0,0.312,0.091,,semester_break,Fall 2025
+2026-01-18,3.964,3.964,0.0,1.0,0.95,0.0,,semester_break,Fall 2025
+2026-01-19,134.707,6.161,0.0,50.0,0.123,0.12,0.1,semester_break,Fall 2025
+2026-01-20,10.033,10.033,1.429,5.0,0.0,0.0,,semester_break,Fall 2025
+2026-01-21,97.307,0.686,0.0,39.0,0.049,0.333,0.1,semester_break,Fall 2025
+2026-01-22,1.208,0.917,0.0,0.0,1.0,,,semester_break,Fall 2025
+2026-01-23,91.161,0.0,0.0,30.0,0.143,0.7,0.55,semester_break,Fall 2025
+2026-01-24,0.222,0.0,0.0,0.0,1.0,,,semester_break,Fall 2025
+2026-01-25,119.717,0.0,0.0,50.0,0.351,0.18,0.2,semester_break,Fall 2025
+2026-01-26,377.481,0.0,0.0,136.0,0.19,0.529,0.1,semester_break,Fall 2025
+2026-01-27,2.064,0.0,0.0,1.0,0.0,0.0,,semester_break,Fall 2025
+2026-01-28,125.478,0.0,0.0,46.0,0.281,0.543,0.45,semester_break,Fall 2025
+2026-01-29,53.839,2.214,0.0,22.0,0.12,0.045,0.05,semester_break,Fall 2025
+2026-01-30,218.78,2.835,0.0,82.0,0.057,0.085,0.25,semester_break,Fall 2025
+2026-01-31,0.0,0.0,0.0,0.0,,,,semester_break,Fall 2025
+2026-02-01,0.0,0.0,1.076,0.0,,,,semester_break,Fall 2025
+2026-02-02,79.912,0.0,0.0,30.0,0.062,0.1,0.1,semester_break,Fall 2025
+2026-02-03,382.206,0.0,2.323,140.0,0.028,0.243,0.55,semester_break,Fall 2025
+2026-02-04,188.794,0.0,0.0,64.0,0.135,0.781,0.3,semester_break,Fall 2025
+2026-02-05,10.842,0.0,0.0,4.0,0.2,0.0,,semester_break,Fall 2025
+2026-02-06,115.485,0.0,0.0,40.0,0.048,0.4,0.55,semester_break,Fall 2025
+2026-02-07,47.305,0.0,0.0,16.0,0.0,0.438,,semester_break,Fall 2025
+2026-02-08,2.016,0.0,0.0,1.0,0.0,0.0,,semester_break,Fall 2025
+2026-02-09,177.503,0.0,0.0,64.0,0.158,0.156,0.0,semester_break,Fall 2025
+2026-02-10,327.025,2.465,1.484,120.0,0.077,0.35,0.0,semester_break,Fall 2025
+2026-02-11,207.242,0.0,2.215,81.0,0.024,0.407,0.2,semester_break,Fall 2025
+2026-02-12,180.609,0.0,0.0,68.0,0.042,0.309,0.0,semester_break,Fall 2025
+2026-02-13,295.58,0.0,6.428,92.0,0.061,0.75,0.05,semester_break,Fall 2025
+2026-02-14,24.862,0.0,0.0,8.0,0.385,0.125,,semester_break,Fall 2025
+2026-02-15,5.634,0.0,0.0,2.0,0.333,0.0,,semester_break,Fall 2025
+2026-02-16,224.15,0.0,0.0,71.0,0.101,0.465,0.15,classes,Spring 2026
+2026-02-17,84.869,0.0,0.0,29.0,0.216,0.138,0.15,classes,Spring 2026
+2026-02-18,108.786,0.0,2.215,42.0,0.143,0.024,0.0,classes,Spring 2026
+2026-02-19,79.829,2.31,0.0,30.0,0.565,0.033,0.05,classes,Spring 2026
+2026-02-20,136.463,0.0,0.0,48.0,0.077,0.375,0.1,classes,Spring 2026
+2026-02-21,70.284,0.0,0.0,20.0,0.048,0.45,0.45,classes,Spring 2026
+2026-02-22,32.869,0.0,0.0,8.0,0.111,0.75,,classes,Spring 2026
+2026-02-23,445.331,0.0,10.271,134.0,0.141,0.664,0.35,classes,Spring 2026
+2026-02-24,392.673,0.0,6.878,106.0,0.028,0.302,0.05,classes,Spring 2026
+2026-02-25,41.676,0.533,0.0,13.0,0.071,0.615,,classes,Spring 2026
+2026-02-26,340.641,2.673,0.0,101.0,0.122,0.297,0.05,classes,Spring 2026
+2026-02-27,107.238,0.0,0.0,32.0,0.22,0.438,0.4,classes,Spring 2026
+2026-02-28,65.259,12.356,0.0,24.0,0.0,0.0,0.0,classes,Spring 2026
+2026-03-01,124.89,0.0,0.0,39.0,0.17,0.231,0.1,classes,Spring 2026
+2026-03-02,260.447,2.613,0.0,82.0,0.128,0.354,0.1,classes,Spring 2026
+2026-03-03,34.914,0.0,0.0,13.0,0.0,0.0,,classes,Spring 2026
+2026-03-04,50.364,0.0,0.0,14.0,0.3,0.071,,classes,Spring 2026
+2026-03-05,270.748,0.0,3.353,106.0,0.124,0.491,0.05,classes,Spring 2026
+2026-03-06,142.625,4.716,0.0,45.0,0.196,0.222,0.05,classes,Spring 2026
+2026-03-07,339.054,0.0,15.222,96.0,0.238,0.333,0.0,classes,Spring 2026
+2026-03-08,96.768,0.0,0.0,27.0,0.069,0.037,0.0,classes,Spring 2026
+2026-03-09,227.565,0.0,5.422,78.0,0.152,0.321,0.05,classes,Spring 2026
+2026-03-10,286.798,4.854,0.827,85.0,0.384,0.682,0.15,classes,Spring 2026
+2026-03-11,138.513,0.0,0.0,37.0,0.14,0.865,0.75,classes,Spring 2026
+2026-03-12,375.154,0.0,18.574,114.0,0.102,0.763,0.45,classes,Spring 2026
+2026-03-13,88.118,0.0,2.858,32.0,0.304,0.312,0.25,classes,Spring 2026
+2026-03-14,175.179,0.0,23.657,67.0,0.28,0.299,0.05,classes,Spring 2026
+2026-03-15,178.021,0.0,5.715,63.0,0.087,0.381,0.05,classes,Spring 2026
+2026-03-16,231.268,0.0,8.475,74.0,0.098,0.405,0.05,classes,Spring 2026
+2026-03-17,323.137,0.0,7.937,105.0,0.198,0.162,0.2,classes,Spring 2026
+2026-03-18,193.849,0.0,12.83,69.0,0.361,0.072,0.05,classes,Spring 2026
+2026-03-19,157.481,0.0,1.892,48.0,0.273,0.104,0.0,spring_break,Spring 2026
+2026-03-20,73.051,0.0,0.0,30.0,0.388,0.033,0.0,spring_break,Spring 2026
+2026-03-21,249.111,0.0,18.358,75.0,0.25,0.267,0.15,spring_break,Spring 2026
+2026-03-22,87.935,0.0,0.0,30.0,0.231,0.533,0.35,spring_break,Spring 2026
+2026-03-23,219.704,0.0,4.821,67.0,0.287,0.507,0.1,classes,Spring 2026
+2026-03-24,299.634,0.0,2.227,100.0,0.242,0.43,0.0,classes,Spring 2026
+2026-03-25,160.442,1.466,4.881,48.0,0.111,0.188,0.0,midterms,Spring 2026
+2026-03-26,241.073,0.0,5.885,73.0,0.223,0.822,0.9,midterms,Spring 2026
+2026-03-27,359.884,21.03,10.491,98.0,0.067,0.816,0.75,midterms,Spring 2026
+2026-03-28,332.913,0.0,21.683,89.0,0.16,0.787,0.45,midterms,Spring 2026
+2026-03-29,599.91,100.623,5.534,184.0,0.203,0.13,0.15,midterms,Spring 2026
+2026-03-30,608.937,137.372,16.683,205.0,0.12,0.532,0.35,midterms,Spring 2026
+2026-03-31,291.562,0.0,11.854,89.0,0.239,0.202,0.0,midterms,Spring 2026
+2026-04-01,285.715,0.0,0.0,90.0,0.244,0.244,0.15,midterms,Spring 2026
+2026-04-02,179.93,0.0,3.365,52.0,0.212,0.058,0.0,classes,Spring 2026
+2026-04-03,317.6,0.0,14.926,95.0,0.144,0.526,0.05,midterms,Spring 2026
+2026-04-04,384.874,279.189,27.652,98.0,0.03,0.878,0.4,midterms,Spring 2026
+2026-04-05,413.583,0.483,22.952,109.0,0.121,0.431,0.45,midterms,Spring 2026
+2026-04-06,349.783,0.0,11.292,96.0,0.15,0.062,0.05,midterms,Spring 2026
+2026-04-07,347.239,0.0,5.532,126.0,0.149,0.111,0.0,classes,Spring 2026
+2026-04-08,392.798,43.086,8.939,111.0,0.119,0.495,0.0,midterms,Spring 2026
+2026-04-09,505.494,0.0,21.789,160.0,0.111,0.363,0.05,midterms,Spring 2026
+2026-04-10,623.129,96.184,32.035,202.0,0.09,0.554,0.45,midterms,Spring 2026
+2026-04-11,452.195,112.877,6.799,167.0,0.072,0.407,0.05,midterms,Spring 2026
+2026-04-12,150.349,0.0,0.0,58.0,0.205,0.052,0.0,midterms,Spring 2026
+2026-04-13,58.226,0.0,4.627,21.0,0.192,0.143,0.15,classes,Spring 2026
+2026-04-14,84.394,0.0,2.215,33.0,0.132,0.03,0.05,classes,Spring 2026
+2026-04-15,167.897,0.0,4.766,63.0,0.292,0.063,0.1,classes,Spring 2026
+2026-04-16,268.817,2.145,20.705,86.0,0.218,0.047,0.0,classes,Spring 2026
+2026-04-17,532.94,1.081,14.375,156.0,0.161,0.179,0.0,classes,Spring 2026
+2026-04-18,502.869,0.0,28.326,149.0,0.172,0.188,0.05,classes,Spring 2026
+2026-04-19,386.62,0.0,2.728,133.0,0.136,0.263,0.0,classes,Spring 2026
+2026-04-20,312.005,0.0,70.602,105.0,0.239,0.181,0.0,classes,Spring 2026
+2026-04-21,201.329,0.0,3.299,71.0,0.253,0.056,0.05,classes,Spring 2026
+2026-04-22,137.448,0.0,178.981,45.0,0.366,0.044,0.0,classes,Spring 2026
+2026-04-23,241.155,0.0,1.953,78.0,0.22,0.051,0.05,classes,Spring 2026
+2026-04-24,300.935,0.0,0.018,102.0,0.089,0.157,0.05,classes,Spring 2026
+2026-04-25,186.282,73.023,3.333,61.0,0.344,0.131,0.0,classes,Spring 2026
+2026-04-26,258.99,0.0,13.801,85.0,0.206,0.129,0.05,classes,Spring 2026
+2026-04-27,510.893,21.387,20.49,198.0,0.3,0.399,0.35,classes,Spring 2026
+2026-04-28,298.473,0.0,2.215,95.0,0.136,0.463,0.15,classes,Spring 2026
+2026-04-29,309.287,0.0,8.852,90.0,0.091,0.367,0.1,midterms,Spring 2026
+2026-04-30,168.974,0.009,57.61,54.0,0.27,0.019,0.0,midterms,Spring 2026
+2026-05-01,372.079,0.0,100.176,142.0,0.096,0.507,0.0,midterms,Spring 2026
+2026-05-02,351.964,14.606,5.126,131.0,0.264,0.275,0.05,midterms,Spring 2026
+2026-05-03,224.169,0.0,0.018,77.0,0.154,0.286,0.35,midterms,Spring 2026
+2026-05-04,268.429,41.692,0.247,84.0,0.222,0.048,0.1,classes,Spring 2026
+2026-05-05,365.233,0.0,9.24,136.0,0.128,0.412,0.05,classes,Spring 2026
+2026-05-06,317.207,22.822,4.629,118.0,0.071,0.28,0.0,midterms,Spring 2026
+2026-05-07,380.955,20.924,6.644,138.0,0.098,0.536,0.1,midterms,Spring 2026
+2026-05-08,738.18,114.786,4.43,235.0,0.133,0.315,0.2,midterms,Spring 2026
+2026-05-09,153.956,0.0,0.0,53.0,0.054,0.094,0.0,midterms,Spring 2026
+2026-05-10,279.939,0.0,2.267,97.0,0.157,0.247,0.0,classes,Spring 2026
+2026-05-11,169.397,0.0,4.627,66.0,0.165,0.227,0.1,classes,Spring 2026
+2026-05-12,89.584,0.0,2.215,34.0,0.19,0.118,0.1,classes,Spring 2026
+2026-05-13,212.559,15.285,3.384,71.0,0.211,0.042,0.05,classes,Spring 2026
+2026-05-14,241.699,0.0,2.215,89.0,0.092,0.247,0.0,classes,Spring 2026
+2026-05-15,135.329,0.0,3.943,47.0,0.19,0.213,0.25,classes,Spring 2026
+2026-05-16,146.749,99.792,3.216,48.0,0.077,0.104,0.1,classes,Spring 2026
+2026-05-17,415.766,252.079,0.834,120.0,0.178,0.033,0.0,classes,Spring 2026
+2026-05-18,145.386,0.0,10.269,48.0,0.127,0.021,0.05,classes,Spring 2026
+2026-05-19,132.406,0.0,0.0,39.0,0.114,0.051,0.05,classes,Spring 2026
+2026-05-20,176.818,0.0,1.862,53.0,0.312,0.113,0.1,classes,Spring 2026
+2026-05-21,153.996,0.0,4.43,57.0,0.081,0.14,0.05,classes,Spring 2026
+2026-05-22,246.864,0.0,1.892,79.0,0.122,0.051,0.05,classes,Spring 2026
+2026-05-23,160.174,0.0,2.215,61.0,0.344,0.016,0.0,pre_finals_holiday,Spring 2026
+2026-05-24,132.406,13.298,3.113,53.0,0.243,0.245,0.0,pre_finals_holiday,Spring 2026
+2026-05-25,303.625,0.0,2.213,99.0,0.1,0.01,0.0,pre_finals_holiday,Spring 2026
+2026-05-26,322.775,0.0,2.241,119.0,0.217,0.336,0.05,pre_finals_holiday,Spring 2026
+2026-05-27,267.465,69.482,4.443,80.0,0.216,0.137,0.05,pre_finals_holiday,Spring 2026
+2026-05-28,567.235,125.053,4.764,168.0,0.25,0.113,0.0,pre_finals_holiday,Spring 2026
+2026-05-29,498.588,93.381,8.249,145.0,0.167,0.097,0.05,pre_finals_holiday,Spring 2026
+2026-05-30,500.373,72.512,0.0,135.0,0.082,0.267,0.0,pre_finals_holiday,Spring 2026
+2026-05-31,436.422,99.272,12.899,127.0,0.086,0.386,0.15,pre_finals_holiday,Spring 2026
+2026-06-01,224.979,3.625,2.049,70.0,0.213,0.086,0.0,finals,Spring 2026
+2026-06-02,322.254,0.0,2.062,105.0,0.216,0.124,0.1,finals,Spring 2026
+2026-06-03,349.003,151.169,1.426,98.0,0.148,0.143,0.0,finals,Spring 2026
+2026-06-04,142.77,0.639,0.0,40.0,0.2,0.0,0.0,finals,Spring 2026
+2026-06-05,202.96,22.597,2.728,57.0,0.149,0.175,0.0,finals,Spring 2026
+2026-06-06,396.762,14.433,0.079,130.0,0.139,0.131,0.0,finals,Spring 2026
+2026-06-07,187.544,1.191,4.115,63.0,0.149,0.238,0.15,finals,Spring 2026
+2026-06-08,327.431,9.118,14.417,94.0,0.105,0.83,0.3,finals,Spring 2026
+2026-06-09,140.111,37.479,0.0,49.0,0.155,0.122,0.0,finals,Spring 2026
+2026-06-10,245.312,0.0,3.301,77.0,0.434,0.208,0.25,finals,Spring 2026
+2026-06-11,405.845,0.0,9.52,118.0,0.208,0.5,0.2,summer,Summer 2026
+2026-06-12,157.865,0.0,5.363,51.0,0.469,0.392,0.15,summer,Summer 2026
+2026-06-13,15.532,3.47,0.0,5.0,0.286,0.0,,summer,Summer 2026
+2026-06-14,421.109,297.462,6.084,117.0,0.127,0.188,0.0,summer,Summer 2026
+2026-06-15,436.025,15.996,14.685,120.0,0.111,0.075,0.0,summer,Summer 2026
+2026-06-16,90.877,67.225,0.24,27.0,0.386,0.037,0.05,summer,Summer 2026
+2026-06-17,363.848,112.573,8.548,99.0,0.357,0.263,0.1,summer,Summer 2026
+2026-06-18,437.636,141.178,12.453,133.0,0.169,0.376,0.0,summer,Summer 2026
+2026-06-19,30.982,9.103,0.036,15.0,0.25,0.133,,summer,Summer 2026
+2026-06-20,95.153,0.0,1.702,32.0,0.238,0.188,0.1,summer,Summer 2026
+2026-06-21,25.354,0.0,0.0,11.0,0.083,0.0,,summer,Summer 2026
+2026-06-22,403.599,0.0,9.715,117.0,0.158,0.385,0.1,summer,Summer 2026
+2026-06-23,470.624,0.0,4.986,137.0,0.199,0.219,0.2,summer,Summer 2026
+2026-06-24,340.524,16.543,5.841,106.0,0.102,0.406,0.2,summer,Summer 2026
+2026-06-25,174.744,0.0,8.111,45.0,0.25,0.089,0.0,summer,Summer 2026
+2026-06-26,340.503,3.99,10.075,109.0,0.232,0.468,0.05,summer,Summer 2026
+2026-06-27,182.566,0.0,2.929,62.0,0.162,0.177,0.15,summer,Summer 2026
+2026-06-28,3.503,0.0,61.127,2.0,0.0,0.0,,summer,Summer 2026
+2026-06-29,314.623,0.0,8.449,109.0,0.148,0.248,0.1,summer,Summer 2026
+2026-06-30,277.193,0.0,6.505,74.0,0.169,0.27,0.0,summer,Summer 2026
+2026-07-01,242.7,0.0,6.38,84.0,0.2,0.095,0.05,summer,Summer 2026
+2026-07-02,153.902,0.0,0.04,42.0,0.276,0.095,0.0,summer,Summer 2026
+2026-07-03,369.252,0.0,10.695,103.0,0.28,0.602,0.05,summer,Summer 2026
+2026-07-04,256.598,0.0,0.191,77.0,0.115,0.247,0.2,summer,Summer 2026
+2026-07-05,45.715,0.0,0.0,14.0,0.548,0.0,,summer,Summer 2026
+2026-07-06,100.364,0.0,0.0,29.0,0.746,0.276,0.35,summer,Summer 2026
+2026-07-07,503.515,0.0,8.069,147.0,0.135,0.517,0.2,summer,Summer 2026
+2026-07-08,64.851,0.0,0.0,18.0,0.357,0.056,,summer,Summer 2026
+2026-07-09,149.774,0.0,6.505,42.0,0.067,0.31,0.05,summer,Summer 2026
+2026-07-10,356.021,29.51,5.392,105.0,0.216,0.448,0.1,summer,Summer 2026
+2026-07-11,314.535,117.13,5.405,101.0,0.318,0.059,0.0,summer,Summer 2026
+2026-07-12,92.881,0.0,2.253,30.0,0.25,0.067,0.0,summer,Summer 2026
+2026-07-13,261.947,0.0,5.467,86.0,0.122,0.07,0.0,summer,Summer 2026
+2026-07-14,453.774,0.0,4.263,149.0,0.026,0.248,0.0,summer,Summer 2026
+2026-07-15,135.496,0.0,4.723,38.0,0.073,0.158,0.2,summer,Summer 2026
+2026-07-16,287.816,0.0,2.482,94.0,0.069,0.596,0.0,summer,Summer 2026
+2026-07-17,100.635,0.0,6.26,31.0,0.262,0.065,0.05,summer,Summer 2026
+2026-07-18,14.325,0.0,0.827,4.0,0.556,0.0,,summer,Summer 2026
+2026-07-19,81.954,2.252,0.827,23.0,0.281,0.0,0.0,summer,Summer 2026
+2026-07-20,51.723,0.0,0.0,22.0,0.083,0.091,0.1,summer,Summer 2026
+2026-07-21,77.795,0.0,7.326,31.0,0.139,0.032,0.05,summer,Summer 2026
+2026-07-22,435.217,0.0,0.0,150.0,0.085,0.253,0.05,summer,Summer 2026
+2026-07-23,171.371,0.0,5.85,52.0,0.224,0.462,0.0,summer,Summer 2026
+2026-07-24,54.864,0.0,0.0,17.0,0.32,0.059,,summer,Summer 2026
+2026-07-25,195.812,0.0,0.0,70.0,0.391,0.171,0.15,summer,Summer 2026
+2026-07-26,41.027,0.0,0.0,14.0,0.562,0.143,,summer,Summer 2026
+2026-07-27,158.316,0.0,17.082,56.0,0.378,0.304,0.1,summer,Summer 2026
+2026-07-28,198.064,0.0,9.267,63.0,0.113,0.302,0.15,summer,Summer 2026
+2026-07-29,122.062,0.0,7.321,42.0,0.25,0.238,0.25,summer,Summer 2026
+2026-07-30,48.994,0.0,3.239,18.0,0.217,0.222,,summer,Summer 2026
+2026-07-31,186.032,0.0,9.125,64.0,0.423,0.25,0.05,summer,Summer 2026
+2026-08-01,152.422,0.0,29.925,58.0,0.713,0.155,0.05,summer,Summer 2026
+2026-08-02,70.39,0.0,2.941,25.0,0.286,0.12,0.1,summer,Summer 2026
+2026-08-03,69.017,5.69,4.478,22.0,0.551,0.0,0.0,summer,Summer 2026
+2026-08-04,167.653,0.0,26.364,53.0,0.284,0.453,0.3,summer,Summer 2026
+2026-08-05,303.585,0.0,8.409,76.0,0.191,0.053,0.0,summer,Summer 2026
+2026-08-06,136.28,0.0,1.92,43.0,0.14,0.233,0.15,summer,Summer 2026
+2026-08-07,308.886,8.668,21.095,82.0,0.118,0.268,0.0,summer,Summer 2026
+2026-08-08,158.44,19.688,6.235,46.0,0.313,0.152,0.05,summer,Summer 2026
+2026-08-09,0.0,0.0,0.0,0.0,,,,summer,Summer 2026
+2026-08-10,273.394,0.0,10.078,73.0,0.517,0.192,0.1,summer,Summer 2026
+2026-08-11,191.798,0.0,11.755,61.0,0.208,0.459,0.35,summer,Summer 2026
+2026-08-12,294.752,0.0,16.564,84.0,0.222,0.131,0.1,summer,Summer 2026
+2026-08-13,327.117,0.0,7.865,107.0,0.213,0.71,0.3,summer,Summer 2026
+2026-08-14,331.932,0.0,0.0,112.0,0.067,0.964,0.85,summer,Summer 2026
+2026-08-15,50.519,12.384,4.671,18.0,0.308,0.833,,summer,Summer 2026
+2026-08-16,105.762,0.0,0.0,37.0,0.051,0.919,0.85,summer,Summer 2026
+2026-08-17,246.243,0.0,0.0,79.0,0.025,0.975,0.9,summer,Summer 2026
+2026-08-18,308.383,0.0,20.641,87.0,0.103,0.609,0.9,summer,Summer 2026
+2026-08-19,187.358,0.0,22.549,51.0,0.239,0.294,0.05,summer,Summer 2026
+2026-08-20,283.647,0.0,16.063,85.0,0.133,0.576,0.55,summer,Summer 2026
+2026-08-21,286.73,30.215,21.772,80.0,0.167,0.575,0.0,summer,Summer 2026
+2026-08-22,391.454,184.801,29.47,104.0,0.071,0.654,0.15,summer,Summer 2026
+2026-08-23,640.594,0.0,36.308,175.0,0.098,0.726,0.5,summer,Summer 2026
+2026-08-24,202.505,0.0,12.769,62.0,0.088,0.419,0.3,summer,Summer 2026
+2026-08-25,157.375,0.0,8.285,52.0,0.268,0.135,0.1,summer,Summer 2026
+2026-08-26,152.742,0.0,5.145,49.0,0.075,0.041,0.05,summer,Summer 2026
+2026-08-27,364.056,0.0,12.819,116.0,0.216,0.397,0.25,summer,Summer 2026
+2026-08-28,187.41,26.94,8.167,67.0,0.173,0.164,0.1,summer,Summer 2026
+2026-08-29,272.25,0.0,1.863,90.0,0.25,0.178,0.05,summer,Summer 2026
+2026-08-30,99.164,0.0,1.92,28.0,0.404,0.286,0.15,summer,Summer 2026
+2026-08-31,287.948,0.0,19.129,77.0,0.181,0.39,0.0,summer,Summer 2026
+2026-09-01,45.267,0.0,2.691,16.0,0.111,0.125,,summer,Summer 2026
+2026-09-02,142.329,0.0,4.775,38.0,0.174,0.184,0.0,summer,Summer 2026
+2026-09-03,63.691,0.0,0.0,17.0,0.32,0.294,,summer,Summer 2026
+2026-09-04,30.78,7.705,1.957,10.0,0.565,0.1,,summer,Summer 2026
+2026-09-05,84.3,15.42,1.27,28.0,0.429,0.071,0.1,summer,Summer 2026
+2026-09-06,20.691,10.383,1.336,7.0,0.0,0.429,,summer,Summer 2026
+2026-09-07,74.361,0.0,5.943,25.0,0.107,0.12,0.05,summer,Summer 2026
+2026-09-08,325.301,0.0,1.863,108.0,0.136,0.38,0.05,summer,Summer 2026
+2026-09-09,259.645,7.092,15.547,78.0,0.071,0.321,0.0,summer,Summer 2026
+2026-09-10,39.765,0.0,4.08,13.0,0.071,0.154,,summer,Summer 2026
+2026-09-11,437.846,0.0,24.941,135.0,0.082,0.43,0.1,summer,Summer 2026
+2026-09-12,21.464,0.0,0.775,7.0,0.5,0.143,,summer,Summer 2026
+2026-09-13,17.794,4.922,2.747,6.0,0.739,0.0,,summer,Summer 2026
+2026-09-14,409.98,5.759,3.071,147.0,0.026,0.803,0.6,summer,Summer 2026
+2026-09-15,210.974,0.0,10.804,50.0,0.091,0.32,0.05,summer,Summer 2026
+2026-09-16,306.067,0.0,8.977,106.0,0.159,0.453,0.1,summer,Summer 2026
+2026-09-17,90.36,0.0,5.403,28.0,0.378,0.071,0.05,summer,Summer 2026
+2026-09-18,25.346,0.606,0.0,9.0,0.471,0.0,,summer,Summer 2026
+2026-09-19,213.707,44.452,9.989,64.0,0.264,0.219,0.05,summer,Summer 2026
+2026-09-20,17.846,0.0,0.0,6.0,0.5,0.0,,summer,Summer 2026
+2026-09-21,202.063,43.377,6.292,65.0,0.27,0.092,0.05,summer,Summer 2026
+2026-09-22,62.49,2.333,0.0,22.0,0.371,0.0,0.0,summer,Summer 2026
+2026-09-23,362.374,0.0,3.088,111.0,0.14,0.036,0.05,summer,Summer 2026
+2026-09-24,151.191,0.0,6.986,44.0,0.17,0.114,0.15,summer,Summer 2026
+2026-09-25,34.252,2.038,1.92,13.0,0.381,0.077,,summer,Summer 2026
+2026-09-26,46.574,9.223,4.548,16.0,0.484,0.188,,summer,Summer 2026
+2026-09-27,40.151,0.0,0.979,13.0,0.188,0.077,,summer,Summer 2026
+2026-09-28,50.453,0.0,0.181,16.0,0.876,0.125,,classes,Fall 2026
+2026-09-29,120.67,0.0,0.0,42.0,0.222,0.19,0.05,classes,Fall 2026
+2026-09-30,124.403,0.0,0.158,45.0,0.25,0.222,0.0,classes,Fall 2026
+2026-10-01,26.861,0.0,1.92,7.0,0.125,0.0,,classes,Fall 2026
+2026-10-02,103.754,0.0,0.0,37.0,0.159,0.459,0.05,classes,Fall 2026
+2026-10-03,30.536,0.0,5.116,8.0,0.2,0.0,,classes,Fall 2026
+2026-10-04,103.469,0.37,0.0,38.0,0.224,0.184,0.1,classes,Fall 2026
+2026-10-05,99.855,0.0,1.92,37.0,0.213,0.135,0.1,classes,Fall 2026
+2026-10-06,49.092,0.0,0.979,18.0,0.1,0.056,,classes,Fall 2026
+2026-10-07,73.205,0.0,2.842,27.0,0.229,0.111,0.15,classes,Fall 2026
+2026-10-08,71.77,11.19,0.979,28.0,0.097,0.107,0.15,classes,Fall 2026
+2026-10-09,145.927,75.121,6.233,51.0,0.215,0.118,0.1,classes,Fall 2026
+2026-10-10,29.377,0.0,4.741,9.0,0.308,0.111,,classes,Fall 2026
+2026-10-11,165.189,13.599,0.0,53.0,0.616,0.132,0.0,classes,Fall 2026
+2026-10-12,90.504,4.744,1.863,37.0,0.178,0.216,0.1,classes,Fall 2026
+2026-10-13,229.764,2.9,8.937,86.0,0.252,0.535,0.05,classes,Fall 2026
+2026-10-14,208.764,13.912,2.031,77.0,0.172,0.532,0.05,classes,Fall 2026
+2026-10-15,311.863,0.0,0.0,107.0,0.018,0.439,0.0,classes,Fall 2026
+2026-10-16,382.884,0.0,7.334,106.0,0.165,0.264,0.0,classes,Fall 2026
+2026-10-17,489.213,6.909,3.87,151.0,0.205,0.331,0.0,classes,Fall 2026
+2026-10-18,163.235,0.0,8.005,47.0,0.203,0.277,0.1,midterms,Fall 2026
+2026-10-19,101.114,0.0,0.219,40.0,0.048,0.35,0.05,midterms,Fall 2026
+2026-10-20,229.523,0.0,7.543,71.0,0.078,0.07,0.05,midterms,Fall 2026
+2026-10-21,169.557,0.0,10.722,55.0,0.214,0.018,0.05,midterms,Fall 2026
+2026-10-22,143.735,3.076,3.692,48.0,0.143,0.062,0.0,classes,Fall 2026
+2026-10-23,142.644,0.0,1.395,44.0,0.676,0.136,0.2,classes,Fall 2026
+2026-10-24,269.392,0.0,2.156,81.0,0.156,0.148,0.0,classes,Fall 2026
+2026-10-25,328.306,0.0,0.827,100.0,0.206,0.49,0.2,classes,Fall 2026
+2026-10-26,179.207,0.0,0.0,62.0,0.114,0.29,0.4,classes,Fall 2026
+2026-10-27,213.903,0.0,0.0,70.0,0.125,0.429,0.0,classes,Fall 2026
+2026-10-28,181.701,52.074,0.0,58.0,0.247,0.207,0.15,classes,Fall 2026
+2026-10-29,168.321,1.596,4.907,45.0,0.135,0.067,0.05,classes,Fall 2026
+2026-10-30,427.213,0.0,7.318,128.0,0.269,0.273,0.0,classes,Fall 2026
+2026-10-31,435.717,10.593,8.346,156.0,0.175,0.506,0.0,classes,Fall 2026
+2026-11-01,187.396,0.0,2.665,74.0,0.169,0.392,0.1,midterms,Fall 2026
+2026-11-02,203.908,0.0,0.0,64.0,0.543,0.031,0.0,midterms,Fall 2026
+2026-11-03,189.032,2.299,3.337,61.0,0.141,0.066,0.0,midterms,Fall 2026
+2026-11-04,217.628,0.0,0.0,65.0,0.133,0.338,0.05,midterms,Fall 2026
+2026-11-05,335.136,3.111,9.093,123.0,0.259,0.398,0.1,midterms,Fall 2026
+2026-11-06,552.05,70.581,16.51,196.0,0.176,0.291,0.0,midterms,Fall 2026
+2026-11-07,141.687,2.919,0.372,44.0,0.228,0.091,0.05,midterms,Fall 2026
+2026-11-08,186.427,14.25,12.329,64.0,0.304,0.062,0.05,classes,Fall 2026
+2026-11-09,218.173,0.975,8.434,67.0,0.295,0.254,0.05,classes,Fall 2026
+2026-11-10,297.61,0.0,28.111,95.0,0.421,0.158,0.0,classes,Fall 2026
+2026-11-11,421.723,58.486,12.31,142.0,0.145,0.528,0.1,classes,Fall 2026
+2026-11-12,245.65,27.429,3.67,81.0,0.243,0.136,0.0,midterms,Fall 2026
+2026-11-13,299.339,15.991,21.73,92.0,0.193,0.511,0.1,midterms,Fall 2026
+2026-11-14,417.387,13.723,49.852,127.0,0.191,0.724,0.45,midterms,Fall 2026
+2026-11-15,268.786,112.301,11.036,79.0,0.177,0.139,0.0,midterms,Fall 2026
+2026-11-16,235.456,0.0,10.52,86.0,0.157,0.116,0.05,midterms,Fall 2026
+2026-11-17,467.086,0.0,45.854,136.0,0.145,0.522,0.15,classes,Fall 2026
+2026-11-18,536.288,0.0,9.817,127.0,0.106,0.78,0.0,classes,Fall 2026
+2026-11-19,360.608,81.456,1.92,132.0,0.374,0.553,0.4,classes,Fall 2026
+2026-11-20,322.79,0.0,0.0,115.0,0.08,0.696,0.1,midterms,Fall 2026
+2026-11-21,141.499,9.868,8.724,48.0,0.407,0.354,0.1,midterms,Fall 2026
+2026-11-22,460.782,30.529,0.578,159.0,0.15,0.874,0.3,midterms,Fall 2026
+2026-11-23,433.605,4.368,4.408,154.0,0.061,0.87,0.1,midterms,Fall 2026
+2026-11-24,227.796,10.204,0.979,80.0,0.091,0.738,0.1,midterms,Fall 2026
+2026-11-25,132.366,0.0,0.069,44.0,0.102,0.227,0.3,midterms,Fall 2026
+2026-11-26,481.528,0.0,8.864,160.0,0.064,0.712,0.05,midterms,Fall 2026
+2026-11-27,254.608,0.0,0.0,86.0,0.131,0.616,0.0,midterms,Fall 2026
+2026-11-28,194.002,2.756,0.592,68.0,0.16,0.456,0.1,classes,Fall 2026
+2026-11-29,91.317,0.0,5.511,38.0,0.568,0.368,0.25,classes,Fall 2026
+2026-11-30,251.614,0.0,18.02,84.0,0.192,0.5,0.0,classes,Fall 2026
+2026-12-01,335.452,0.0,1.943,117.0,0.127,0.744,0.0,classes,Fall 2026
+2026-12-02,495.83,0.0,13.149,168.0,0.236,0.738,0.1,midterms,Fall 2026
+2026-12-03,460.876,0.0,0.0,146.0,0.088,0.521,0.85,midterms,Fall 2026
+2026-12-04,557.064,7.846,1.772,174.0,0.253,0.408,0.0,midterms,Fall 2026
+2026-12-05,341.032,5.138,26.802,100.0,0.153,0.37,0.15,midterms,Fall 2026
+2026-12-06,0.0,0.0,0.0,0.0,,,,classes,Fall 2026
+2026-12-07,250.831,0.0,0.0,79.0,0.081,0.101,0.1,classes,Fall 2026
+2026-12-08,332.183,0.0,10.18,112.0,0.3,0.411,0.2,midterms,Fall 2026
+2026-12-09,447.731,1.817,20.864,143.0,0.35,0.531,0.1,midterms,Fall 2026
+2026-12-10,381.321,108.075,0.0,137.0,0.255,0.562,0.0,midterms,Fall 2026
+2026-12-11,375.107,35.747,0.0,129.0,0.085,0.605,0.35,midterms,Fall 2026
+2026-12-12,33.939,27.18,0.0,12.0,0.2,0.417,,classes,Fall 2026
+2026-12-13,303.74,0.0,0.0,111.0,0.25,0.712,0.1,classes,Fall 2026
+2026-12-14,207.287,0.0,0.0,74.0,0.321,0.149,0.0,classes,Fall 2026
+2026-12-15,355.785,29.658,0.0,123.0,0.313,0.52,0.1,classes,Fall 2026
+2026-12-16,258.166,0.0,0.0,98.0,0.372,0.765,0.9,midterms,Fall 2026
+2026-12-17,433.605,0.0,0.026,145.0,0.316,0.138,0.0,midterms,Fall 2026
+2026-12-18,384.882,65.068,0.0,123.0,0.196,0.854,0.35,midterms,Fall 2026
+2026-12-19,102.511,0.0,4.196,35.0,0.314,0.257,0.3,midterms,Fall 2026
+2026-12-20,20.671,0.0,0.0,8.0,0.5,0.5,,classes,Fall 2026
+2026-12-21,85.99,0.0,0.0,34.0,0.227,0.294,0.35,classes,Fall 2026
+2026-12-22,281.853,0.0,0.0,91.0,0.18,0.088,0.05,midterms,Fall 2026
+2026-12-23,158.37,31.919,2.642,52.0,0.505,0.058,0.05,midterms,Fall 2026
+2026-12-24,240.122,56.892,0.043,69.0,0.216,0.188,0.0,midterms,Fall 2026
+2026-12-25,215.915,0.21,1.021,77.0,0.274,0.416,0.0,midterms,Fall 2026
