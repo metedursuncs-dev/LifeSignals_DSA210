@@ -1,0 +1,13 @@
+feature,comparison,terms,exam_days,classes_mean,exam_mean,terms_higher_in_exams,p,p_holm
+music_minutes,all exams,5.0,156.0,164.9842,197.6556,4.0,0.0959,0.2877
+night_minutes,all exams,5.0,156.0,6.2154,12.946,4.0,0.0208,0.0832
+short_play_share,all exams,5.0,156.0,0.2539,0.2715,2.0,0.3619,0.7237
+repeat_share_first20,all exams,5.0,156.0,0.1198,0.1131,3.0,0.7708,0.7708
+music_minutes,midterms,4.0,115.0,169.0987,246.4056,4.0,0.0012,0.0048
+night_minutes,midterms,4.0,115.0,6.9754,15.1832,3.0,0.0332,0.0996
+short_play_share,midterms,4.0,115.0,0.2503,0.2422,1.0,0.7049,0.7049
+repeat_share_first20,midterms,4.0,115.0,0.119,0.153,3.0,0.2346,0.4692
+music_minutes,finals,4.0,41.0,155.127,158.6724,3.0,0.9013,1.0
+night_minutes,finals,4.0,41.0,5.6732,13.941,3.0,0.0776,0.3104
+short_play_share,finals,4.0,41.0,0.2559,0.2712,2.0,0.628,1.0
+repeat_share_first20,finals,4.0,41.0,0.1275,0.0638,0.0,0.1265,0.3795
