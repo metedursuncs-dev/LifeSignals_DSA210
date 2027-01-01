@@ -1,0 +1,11 @@
+model,term,auc,balanced_accuracy
+logistic regression,Fall 2024 (prep),0.529,0.452
+logistic regression,Spring 2025,0.516,0.535
+logistic regression,Fall 2025,0.502,0.532
+logistic regression,Spring 2026,0.499,0.479
+logistic regression,Fall 2026,0.537,0.548
+random forest,Fall 2024 (prep),0.189,0.407
+random forest,Spring 2025,0.571,0.55
+random forest,Fall 2025,0.638,0.547
+random forest,Spring 2026,0.629,0.61
+random forest,Fall 2026,0.687,0.603
